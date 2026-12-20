@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://vine.grapeleafi.top/sitemap.xml

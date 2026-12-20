@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>VinePet — 桌面宠物 · Vine 系列</title>
+  <meta name="description" content="一只住在桌面上的 2D 宠物，安静地走来走去。用 Tauri 2 + React + TypeScript 做的桌面宠物：透明无边框窗口、帧动画状态机、像素级点击穿透、可导入的宠物包，以及一套沙箱化的插件系">
+  <link rel="canonical" href="https://vine.grapeleafi.top/projects/vinepet/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Vine 系列">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:title" content="VinePet — 桌面宠物 · Vine 系列">
+  <meta property="og:description" content="一只住在桌面上的 2D 宠物，安静地走来走去。用 Tauri 2 + React + TypeScript 做的桌面宠物：透明无边框窗口、帧动画状态机、像素级点击穿透、可导入的宠物包，以及一套沙箱化的插件系">
+  <meta property="og:url" content="https://vine.grapeleafi.top/projects/vinepet/">
+  <meta property="og:image" content="https://vine.grapeleafi.top/assets/og/vinepet.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#12271C">
+  <link rel="icon" type="image/svg+xml" href="/assets/brand/mark.svg">
+  <link rel="stylesheet" href="/assets/css/site.css">
+  
+</head>
+<body class="page-detail family-creative">
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="/" aria-label="Vine 系列首页">
+        <img src="/assets/brand/mark.svg" width="34" height="34" alt="">
+        <span class="brand-text"><strong>Vine</strong> 系列</span>
+      </a>
+      <nav class="site-nav" aria-label="产品分类">
+        <a href="/#reading">阅读 · 文档 · 计划</a>
+      <a href="/#tools">协作 · 系统 · 文件工具</a>
+      <a href="/#creative">媒体 · 桌面 · 创作</a>
+        <a class="nav-out" href="https://grapeleafi.top" target="_blank" rel="noopener noreferrer">藤栖龟舍 <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+<div class="detail family-creative">
+      <header class="detail-hero">
+        <div class="wrap">
+          <nav class="crumbs" aria-label="面包屑">
+            <a href="/">Vine 系列</a><span aria-hidden="true">/</span><a href="/#creative">媒体 · 桌面 · 创作</a><span aria-hidden="true">/</span><span>VinePet</span>
+          </nav>
+          <div class="detail-hero-inner">
+            <img class="detail-icon" src="/assets/icons/vinepet.png" width="128" height="128" alt="VinePet 图标">
+            <div class="detail-head">
+              <div class="detail-title-row">
+                <h1>VinePet</h1>
+                <span class="status status-wip">开发中</span>
+              </div>
+              <p class="detail-sub">桌面宠物</p>
+              <p class="detail-tagline">一只住在桌面上的 2D 宠物，安静地走来走去</p>
+              <div class="chips"><span class="chip">Windows</span><span class="chip">macOS</span><span class="chip">Linux</span></div>
+              <div class="cta-row"><a class="btn btn-primary" href="https://github.com/VineTurtleStudio/VinePet" target="_blank" rel="noopener noreferrer">查看仓库 <span aria-hidden="true">→</span></a></div>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <section class="section section-intro">
+        <div class="wrap narrow">
+          <p class="lead">用 Tauri 2 + React + TypeScript 做的桌面宠物：透明无边框窗口、帧动画状态机、像素级点击穿透、可导入的宠物包，以及一套沙箱化的插件系统。不读取屏幕内容、不上传数据、不消耗模型 Token——它只是一只在桌面上走来走去的小动物，以及一层你可以自己扩展的插件壳。</p>
+          <dl class="meta-row"><div><dt>分类</dt><dd>媒体 · 桌面 · 创作</dd></div><div><dt>版本</dt><dd>0.x</dd></div><div><dt>最近更新</dt><dd>2026-12-18</dd></div><div><dt>技术栈</dt><dd>Tauri 2 · React · TypeScript · Rust</dd></div></dl>
+        </div>
+      </section>
+
+<section class="section" id="features">
+        <div class="wrap">
+          <h2 class="section-title">功能与特性</h2>
+          <div class="feature-grid">
+            <article class="feature">
+              <span class="feature-no">01</span>
+              <div>
+                <h3>透明无边框窗口</h3>
+                <p>无标题栏、可拖拽，位置与大小记忆。</p>
+              </div>
+            </article>
+            <article class="feature">
+              <span class="feature-no">02</span>
+              <div>
+                <h3>帧动画状态机</h3>
+                <p>待机、移动、互动等状态自动切换。</p>
+              </div>
+            </article>
+            <article class="feature">
+              <span class="feature-no">03</span>
+              <div>
+                <h3>像素级点击穿透</h3>
+                <p>只有落在宠物身上的点击才被接收，其余交给桌面。</p>
+              </div>
+            </article>
+            <article class="feature">
+              <span class="feature-no">04</span>
+              <div>
+                <h3>宠物包导入</h3>
+                <p>zip 形式的宠物包，包含贴图与动作定义；支持 GIF 导入。</p>
+              </div>
+            </article>
+            <article class="feature">
+              <span class="feature-no">05</span>
+              <div>
+                <h3>沙箱插件</h3>
+                <p>插件只能通过声明过的能力访问外部，避免任意文件读写。</p>
+              </div>
+            </article>
+            <article class="feature">
+              <span class="feature-no">06</span>
+              <div>
+                <h3>可选 AI 聊天</h3>
+                <p>独立插件：只有主动启用并填入自己的 API Key 后才会联网，可接 GLM、DeepSeek 等 OpenAI 兼容接口。</p>
+              </div>
+            </article>
+            <article class="feature">
+              <span class="feature-no">07</span>
+              <div>
+                <h3>开机自启与托盘</h3>
+                <p>托盘菜单、开机自启、跨屏拖动时自动校正位置。</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="get">
+        <div class="wrap narrow">
+          <h2 class="section-title">源码与构建</h2>
+          <p class="section-note">项目仍在开发中，尚未发布安装包。可以先从 GitHub 获取源码，按 README 用 Tauri 2 构建。</p>
+          <ul class="dl-list">
+          <li class="dl-row dl-picked">
+            <div class="dl-main">
+              <p class="dl-name">源码仓库</p>
+              <p class="dl-meta">github.com/VineTurtleStudio/VinePet</p>
+              <p class="dl-note">Tauri 2 + React + TypeScript</p>
+            </div>
+            <a class="btn btn-primary" href="https://github.com/VineTurtleStudio/VinePet" target="_blank" rel="noopener noreferrer">查看仓库</a>
+          </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section" id="progress">
+        <div class="wrap narrow">
+          <h2 class="section-title">当前进度</h2>
+          <ul class="progress-list">
+            <li class="is-done">
+              <span class="progress-mark" aria-hidden="true">✓</span>
+              <span>透明无边框窗口与像素级点击穿透</span>
+              <span class="progress-state">已完成</span>
+            </li>
+            <li class="is-done">
+              <span class="progress-mark" aria-hidden="true">✓</span>
+              <span>帧动画状态机与宠物包导入</span>
+              <span class="progress-state">已完成</span>
+            </li>
+            <li class="is-done">
+              <span class="progress-mark" aria-hidden="true">✓</span>
+              <span>沙箱插件与可选 AI 聊天插件</span>
+              <span class="progress-state">已完成</span>
+            </li>
+            <li class="is-done">
+              <span class="progress-mark" aria-hidden="true">✓</span>
+              <span>开机自启、托盘菜单与多显示器支持</span>
+              <span class="progress-state">已完成</span>
+            </li>
+            <li class="is-todo">
+              <span class="progress-mark" aria-hidden="true">·</span>
+              <span>新版应用图标替换（旧角色头像停用）</span>
+              <span class="progress-state">计划中</span>
+            </li>
+            <li class="is-todo">
+              <span class="progress-mark" aria-hidden="true">·</span>
+              <span>打包发布与首次公开版本</span>
+              <span class="progress-state">计划中</span>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section" id="related">
+        <div class="wrap">
+          <h2 class="section-title">相关项目</h2>
+          <div class="card-grid card-grid-3">
+            <a class="pcard family-creative pcard-compact" href="/projects/vineplayer/">
+      <div class="pcard-top">
+        <img class="pcard-icon" src="/assets/icons/vineplayer.png" width="64" height="64" alt="" loading="lazy">
+        <span class="status status-wip" title="开发中">0.3.0 · 开发中</span>
+      </div>
+      <div class="pcard-body">
+        <h3 class="pcard-name">VinePlayer</h3>
+        <p class="pcard-sub">本地音视频播放器</p>
+        <p class="pcard-tagline">基于 FFmpeg 的本地播放器，还有一个能拎出来的迷你窗口</p>
+      </div>
+      <div class="pcard-foot">
+        <div class="pcard-chips"><span class="chip">Windows</span><span class="chip">Linux</span><span class="chip">macOS</span></div>
+        <span class="pcard-go" aria-hidden="true">查看 <span>→</span></span>
+      </div>
+    </a>
+            <a class="pcard family-creative pcard-compact" href="/projects/vinescore/">
+      <div class="pcard-top">
+        <img class="pcard-icon" src="/assets/icons/vinescore.png" width="64" height="64" alt="" loading="lazy">
+        <span class="status status-preview" title="预览版">开发预览 · 未上架</span>
+      </div>
+      <div class="pcard-body">
+        <h3 class="pcard-name">VineScore+</h3>
+        <p class="pcard-sub">手写乐谱识别与 MusicXML 导出</p>
+        <p class="pcard-tagline">在手机和平板上手写五线谱，直接变成结构化乐谱</p>
+      </div>
+      <div class="pcard-foot">
+        <div class="pcard-chips"><span class="chip">HarmonyOS NEXT（手机 / 平板）</span></div>
+        <span class="pcard-go" aria-hidden="true">查看 <span>→</span></span>
+      </div>
+    </a>
+          </div>
+        </div>
+      </section>
+    </div>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"VinePet","description":"一只住在桌面上的 2D 宠物，安静地走来走去","url":"https://vine.grapeleafi.top/projects/vinepet/","image":"https://vine.grapeleafi.top/assets/icons/vinepet.png","operatingSystem":"Windows, macOS, Linux","applicationCategory":"MultimediaApplication","inLanguage":"zh-CN","sameAs":["https://github.com/VineTurtleStudio/VinePet"]}</script>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div class="footer-about">
+        <p class="footer-brand">Vine 系列 · VineTurtle Studio</p>
+        <p class="footer-note">本地优先的桌面、移动与自托管工具。数据留在自己手里。</p>
+      </div>
+      <div class="footer-links">
+        <a href="https://grapeleafi.top" target="_blank" rel="noopener noreferrer">藤栖龟舍</a>
+        <a href="https://github.com/VineTurtleStudio" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="/sitemap.xml">站点地图</a>
+      </div>
+    </div>
+    <p class="wrap footer-copy">© 2026 VineTurtle Studio · vine.grapeleafi.top</p>
+  </footer>
+  <div class="lightbox" id="lightbox" hidden aria-hidden="true" role="dialog" aria-modal="true" aria-label="截图预览">
+    <button class="lightbox-close" type="button" aria-label="关闭预览">×</button>
+    <button class="lightbox-nav lightbox-prev" type="button" aria-label="上一张">‹</button>
+    <figure class="lightbox-figure">
+      <img class="lightbox-img" src="" alt="">
+      <figcaption class="lightbox-caption"></figcaption>
+    </figure>
+    <button class="lightbox-nav lightbox-next" type="button" aria-label="下一张">›</button>
+  </div>
+  <script src="/assets/js/site.js" defer></script>
+</body>
+</html>

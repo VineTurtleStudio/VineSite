@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>VinePlayer — 本地音视频播放器 · Vine 系列</title>
+  <meta name="description" content="基于 FFmpeg 的本地播放器，还有一个能拎出来的迷你窗口。VinePlayer 是 Tauri 2 + Rust 写的桌面播放器。前端是原生 HTML / CSS / JavaScript，没有打包器；后端负责解码调度">
+  <link rel="canonical" href="https://vine.grapeleafi.top/projects/vineplayer/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Vine 系列">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:title" content="VinePlayer — 本地音视频播放器 · Vine 系列">
+  <meta property="og:description" content="基于 FFmpeg 的本地播放器，还有一个能拎出来的迷你窗口。VinePlayer 是 Tauri 2 + Rust 写的桌面播放器。前端是原生 HTML / CSS / JavaScript，没有打包器；后端负责解码调度">
+  <meta property="og:url" content="https://vine.grapeleafi.top/projects/vineplayer/">
+  <meta property="og:image" content="https://vine.grapeleafi.top/assets/og/vineplayer.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#12271C">
+  <link rel="icon" type="image/svg+xml" href="/assets/brand/mark.svg">
+  <link rel="stylesheet" href="/assets/css/site.css">
+  
+</head>
+<body class="page-detail family-creative">
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="/" aria-label="Vine 系列首页">
+        <img src="/assets/brand/mark.svg" width="34" height="34" alt="">
+        <span class="brand-text"><strong>Vine</strong> 系列</span>
+      </a>
+      <nav class="site-nav" aria-label="产品分类">
+        <a href="/#reading">阅读 · 文档 · 计划</a>
+      <a href="/#tools">协作 · 系统 · 文件工具</a>
+      <a href="/#creative">媒体 · 桌面 · 创作</a>
+        <a class="nav-out" href="https://grapeleafi.top" target="_blank" rel="noopener noreferrer">藤栖龟舍 <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+<div class="detail family-creative">
+      <header class="detail-hero">
+        <div class="wrap">
+          <nav class="crumbs" aria-label="面包屑">
+            <a href="/">Vine 系列</a><span aria-hidden="true">/</span><a href="/#creative">媒体 · 桌面 · 创作</a><span aria-hidden="true">/</span><span>VinePlayer</span>
+          </nav>
+          <div class="detail-hero-inner">
+            <img class="detail-icon" src="/assets/icons/vineplayer.png" width="128" height="128" alt="VinePlayer 图标">
+            <div class="detail-head">
+              <div class="detail-title-row">
+                <h1>VinePlayer</h1>
+                <span class="status status-wip">0.3.0 · 开发中</span>
+              </div>
+              <p class="detail-sub">本地音视频播放器</p>
+              <p class="detail-tagline">基于 FFmpeg 的本地播放器，还有一个能拎出来的迷你窗口</p>
+              <div class="chips"><span class="chip">Windows</span><span class="chip">Linux</span><span class="chip">macOS</span></div>
+              <div class="cta-row"><a class="btn btn-primary" href="https://github.com/VineTurtleStudio/VinePlayer" target="_blank" rel="noopener noreferrer">查看仓库 <span aria-hidden="true">→</span></a></div>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <section class="section section-intro">
+        <div class="wrap narrow">
+          <p class="lead">VinePlayer 是 Tauri 2 + Rust 写的桌面播放器。前端是原生 HTML / CSS / JavaScript，没有打包器；后端负责解码调度、本地流服务和元数据读取。音视频文件只在本机读取，不联网、不上传。</p>
+          <dl class="meta-row"><div><dt>分类</dt><dd>媒体 · 桌面 · 创作</dd></div><div><dt>版本</dt><dd>0.3.0</dd></div><div><dt>最近更新</dt><dd>2026-12-18</dd></div><div><dt>技术栈</dt><dd>Tauri 2 · Rust · FFmpeg · 原生 HTML / CSS / JS</dd></div></dl>
+        </div>
+      </section>
+
+<section class="section" id="features">
+        <div class="wrap">
+          <h2 class="section-title">功能与特性</h2>
+          <div class="feature-grid">
+            <article class="feature">
+              <span class="feature-no">01</span>
+              <div>
+                <h3>原生前端，无打包器</h3>
+                <p>界面用原生 HTML / CSS / JavaScript 写，启动路径短，调试直接。</p>
+              </div>
+            </article>
+            <article class="feature">
+              <span class="feature-no">02</span>
+              <div>
+                <h3>FFmpeg sidecar</h3>
+                <p>非原生格式交给随应用分发的 ffmpeg / ffprobe 静态二进制处理。</p>
+              </div>
+            </article>
+            <article class="feature">
+              <span class="feature-no">03</span>
+              <div>
+                <h3>本地流服务</h3>
+                <p>后端负责解码调度、本地流服务与元数据读取，文件只在本机读取。</p>
+              </div>
+            </article>
+            <article class="feature">
+              <span class="feature-no">04</span>
+              <div>
+                <h3>播放列表持久化</h3>
+                <p>播放列表保存与恢复。</p>
+              </div>
+            </article>
+            <article class="feature">
+              <span class="feature-no">05</span>
+              <div>
+                <h3>字幕轨道</h3>
+                <p>支持字幕轨道切换。</p>
+              </div>
+            </article>
+            <article class="feature">
+              <span class="feature-no">06</span>
+              <div>
+                <h3>托盘与迷你播放器</h3>
+                <p>系统托盘控制，以及可以拎出来的透明无边框迷你播放器窗口。</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="get">
+        <div class="wrap narrow">
+          <h2 class="section-title">源码与构建</h2>
+          <p class="section-note">版本 0.3.0，暂未发布安装包。构建前需要先按仓库说明准备 FFmpeg / ffprobe sidecar。</p>
+          <ul class="dl-list">
+          <li class="dl-row dl-picked">
+            <div class="dl-main">
+              <p class="dl-name">源码仓库</p>
+              <p class="dl-meta">github.com/VineTurtleStudio/VinePlayer</p>
+              <p class="dl-note">含 FFmpeg sidecar 准备说明</p>
+            </div>
+            <a class="btn btn-primary" href="https://github.com/VineTurtleStudio/VinePlayer" target="_blank" rel="noopener noreferrer">查看仓库</a>
+          </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section" id="progress">
+        <div class="wrap narrow">
+          <h2 class="section-title">当前进度</h2>
+          <ul class="progress-list">
+            <li class="is-done">
+              <span class="progress-mark" aria-hidden="true">✓</span>
+              <span>音频 / 视频播放</span>
+              <span class="progress-state">已完成</span>
+            </li>
+            <li class="is-done">
+              <span class="progress-mark" aria-hidden="true">✓</span>
+              <span>播放列表持久化</span>
+              <span class="progress-state">已完成</span>
+            </li>
+            <li class="is-done">
+              <span class="progress-mark" aria-hidden="true">✓</span>
+              <span>字幕轨道</span>
+              <span class="progress-state">已完成</span>
+            </li>
+            <li class="is-done">
+              <span class="progress-mark" aria-hidden="true">✓</span>
+              <span>系统托盘与迷你播放器</span>
+              <span class="progress-state">已完成</span>
+            </li>
+            <li class="is-todo">
+              <span class="progress-mark" aria-hidden="true">·</span>
+              <span>公开发行包（需随包分发 FFmpeg sidecar）</span>
+              <span class="progress-state">计划中</span>
+            </li>
+            <li class="is-todo">
+              <span class="progress-mark" aria-hidden="true">·</span>
+              <span>界面截图与规范图标</span>
+              <span class="progress-state">计划中</span>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section" id="related">
+        <div class="wrap">
+          <h2 class="section-title">相关项目</h2>
+          <div class="card-grid card-grid-3">
+            <a class="pcard family-creative pcard-compact" href="/projects/vinepet/">
+      <div class="pcard-top">
+        <img class="pcard-icon" src="/assets/icons/vinepet.png" width="64" height="64" alt="" loading="lazy">
+        <span class="status status-wip" title="开发中">开发中</span>
+      </div>
+      <div class="pcard-body">
+        <h3 class="pcard-name">VinePet</h3>
+        <p class="pcard-sub">桌面宠物</p>
+        <p class="pcard-tagline">一只住在桌面上的 2D 宠物，安静地走来走去</p>
+      </div>
+      <div class="pcard-foot">
+        <div class="pcard-chips"><span class="chip">Windows</span><span class="chip">macOS</span><span class="chip">Linux</span></div>
+        <span class="pcard-go" aria-hidden="true">查看 <span>→</span></span>
+      </div>
+    </a>
+            <a class="pcard family-creative pcard-compact" href="/projects/vinescore/">
+      <div class="pcard-top">
+        <img class="pcard-icon" src="/assets/icons/vinescore.png" width="64" height="64" alt="" loading="lazy">
+        <span class="status status-preview" title="预览版">开发预览 · 未上架</span>
+      </div>
+      <div class="pcard-body">
+        <h3 class="pcard-name">VineScore+</h3>
+        <p class="pcard-sub">手写乐谱识别与 MusicXML 导出</p>
+        <p class="pcard-tagline">在手机和平板上手写五线谱，直接变成结构化乐谱</p>
+      </div>
+      <div class="pcard-foot">
+        <div class="pcard-chips"><span class="chip">HarmonyOS NEXT（手机 / 平板）</span></div>
+        <span class="pcard-go" aria-hidden="true">查看 <span>→</span></span>
+      </div>
+    </a>
+          </div>
+        </div>
+      </section>
+    </div>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"VinePlayer","description":"基于 FFmpeg 的本地播放器，还有一个能拎出来的迷你窗口","url":"https://vine.grapeleafi.top/projects/vineplayer/","image":"https://vine.grapeleafi.top/assets/icons/vineplayer.png","operatingSystem":"Windows, Linux, macOS","applicationCategory":"MultimediaApplication","inLanguage":"zh-CN","softwareVersion":"0.3.0","sameAs":["https://github.com/VineTurtleStudio/VinePlayer"]}</script>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div class="footer-about">
+        <p class="footer-brand">Vine 系列 · VineTurtle Studio</p>
+        <p class="footer-note">本地优先的桌面、移动与自托管工具。数据留在自己手里。</p>
+      </div>
+      <div class="footer-links">
+        <a href="https://grapeleafi.top" target="_blank" rel="noopener noreferrer">藤栖龟舍</a>
+        <a href="https://github.com/VineTurtleStudio" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="/sitemap.xml">站点地图</a>
+      </div>
+    </div>
+    <p class="wrap footer-copy">© 2026 VineTurtle Studio · vine.grapeleafi.top</p>
+  </footer>
+  <div class="lightbox" id="lightbox" hidden aria-hidden="true" role="dialog" aria-modal="true" aria-label="截图预览">
+    <button class="lightbox-close" type="button" aria-label="关闭预览">×</button>
+    <button class="lightbox-nav lightbox-prev" type="button" aria-label="上一张">‹</button>
+    <figure class="lightbox-figure">
+      <img class="lightbox-img" src="" alt="">
+      <figcaption class="lightbox-caption"></figcaption>
+    </figure>
+    <button class="lightbox-nav lightbox-next" type="button" aria-label="下一张">›</button>
+  </div>
+  <script src="/assets/js/site.js" defer></script>
+</body>
+</html>

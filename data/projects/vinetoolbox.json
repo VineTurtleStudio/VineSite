@@ -1,0 +1,40 @@
+{
+  "slug": "vinetoolbox",
+  "order": 9,
+  "name": "VineToolbox",
+  "subtitle": "离线桌面工具箱",
+  "tagline": "图片、文本、编码、开发者、文件五类工具，全部离线运行",
+  "family": "creative",
+  "type": "project",
+  "status": "wip",
+  "statusLabel": "开发中",
+  "version": "dev",
+  "updated": "2026-12-18",
+  "platforms": ["Windows", "macOS", "Linux"],
+  "stack": ["Tauri 2", "React", "Rust"],
+  "icon": "/assets/icons/vinetoolbox.png",
+  "repo": "",
+  "summary": "所有工具都在本地跑，不上传文件、不联网。单页卡片首页加搜索，再点进具体工具页——图片、文本、编码、开发者、文件五类常用小工具开箱即用。",
+  "highlights": [
+    { "title": "图片", "desc": "格式转换（PNG / JPEG / WebP / BMP / ICO / GIF 互转，支持批量与缩放）、图片压缩（目标大小 / 质量 / 边长）、图片与 Base64 互转。" },
+    { "title": "文本", "desc": "去重、字数统计、JSON 格式化 / 压缩 / 校验、12 种命名风格转换、文本差异对比。" },
+    { "title": "编码", "desc": "Base64、URL、HTML 实体编解码，二 / 八 / 十 / 十六 / 32 / 36 进制转换（支持补码），二维码生成与解码。" },
+    { "title": "开发者", "desc": "UUID（v1 / v4 / v7，可批量）生成，时间戳与 ISO / UTC / 相对时间互转。" },
+    { "title": "文件与其他", "desc": "批量重命名（前缀 / 后缀 / 序号 / 查找替换 / 大小写）、单位换算、日期计算、随机数生成。" },
+    { "title": "离线优先", "desc": "所有处理在本地完成，不上传文件、不联网。" }
+  ],
+  "progress": [
+    { "done": true, "text": "五类工具卡片首页与搜索" },
+    { "done": true, "text": "图片、文本、编码、开发者、文件工具集" },
+    { "done": false, "text": "公开发行包" },
+    { "done": false, "text": "界面截图与仓库公开" }
+  ],
+  "shots": [],
+  "get": {
+    "kind": "none",
+    "title": "暂未发布",
+    "note": "项目仍在整理中，尚未公开仓库与安装包。",
+    "items": []
+  },
+  "related": ["vinehub", "vinedeck"]
+}

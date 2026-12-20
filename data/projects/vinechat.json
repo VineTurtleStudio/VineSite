@@ -1,0 +1,63 @@
+{
+  "slug": "vinechat",
+  "order": 1,
+  "name": "VineChat",
+  "subtitle": "局域网即时通讯",
+  "tagline": "一台自己的服务器，一套像 QQ 一样的聊天工具",
+  "family": "tools",
+  "type": "product",
+  "status": "beta",
+  "statusLabel": "1.0.0-beta 公测中",
+  "version": "1.0.0-beta",
+  "updated": "2026-12-20",
+  "platforms": ["Windows", "Android", "Web", "自托管服务端"],
+  "stack": ["Go", "Vue 3", "Wails v2", "SQLite", "WebSocket"],
+  "icon": "/assets/icons/vinechat.png",
+  "repo": "",
+  "homepage": "https://chat.grapeleafi.top",
+  "summary": "VineChat 是给局域网和小团队用的即时通讯软件：一个 Go 单文件服务端同时提供 REST API、WebSocket 和内嵌网页端；桌面端是 Wails 壳，安卓端是 1.2 MB 的 WebView 壳。账号、聊天记录、文件和备份全部保存在你自己的服务器上。",
+  "highlights": [
+    { "title": "账号与好友", "desc": "注册自动分配数字账号（从 100001 起），支持账号 / 用户名 / 邮箱登录；按账号、用户名或昵称加好友，可设备注。" },
+    { "title": "单聊与群聊", "desc": "建群、群公告、拉人踢人、群主与管理员角色；@ 提及（含 @全体成员）、引用回复、消息转发、表情回应与撤回。" },
+    { "title": "富媒体消息", "desc": "图片自动生成缩略图，视频在气泡内直接播放，支持文件、语音、草稿，拖拽或粘贴即可发送，单文件上限 300 MB。" },
+    { "title": "动态与通知", "desc": "类朋友圈的动态发布、点赞与评论；在线状态、对方输入中、已读回执、未读数与桌面通知。" },
+    { "title": "安全与隐私", "desc": "Argon2id 密码哈希、令牌只存 SHA-256、两步验证（TOTP + 恢复码）、新设备登录验证、登录设备管理；可选端到端加密（ECDH P-256 + AES-256-GCM）。" },
+    { "title": "连接方式", "desc": "单聊默认尝试 WebRTC P2P 直连，连不上自动回退服务器；局域网与公网都能接入，当前公网入口为 chat.grapeleafi.top。" },
+    { "title": "备份与更新", "desc": "SQLite 在线快照加附件打包为 AES-256-GCM 加密备份，自动保留最近 10 份；内置软件更新中心，桌面端应用内更新、手机端下载 APK。" },
+    { "title": "运行模式", "desc": "标准 / 轻量 / 中继三档，在管理后台一键切换，配置低的服务器也能跑。" }
+  ],
+  "shotsTitle": "界面预览",
+  "shotsNote": "截图来自开发与测试阶段的真机 / 实机环境，界面里的「手机测试」「测试」为测试账号。",
+  "shots": [
+    { "src": "/assets/shots/vinechat/chat-light.webp", "alt": "VineChat 桌面端聊天界面（浅色）", "caption": "桌面端聊天界面（浅色）" },
+    { "src": "/assets/shots/vinechat/chat-dark.webp", "alt": "VineChat 桌面端聊天界面（深色）", "caption": "桌面端聊天界面（深色）" },
+    { "src": "/assets/shots/vinechat/settings.webp", "alt": "VineChat 设置面板", "caption": "设置：通用与连接方式" },
+    { "src": "/assets/shots/vinechat/login.webp", "alt": "VineChat 网页端登录页", "caption": "网页端登录页" },
+    { "src": "/assets/shots/vinechat/mobile-login.webp", "alt": "VineChat 手机端登录页", "caption": "手机端登录页" },
+    { "src": "/assets/shots/vinechat/mobile-chat.webp", "alt": "VineChat 手机端聊天界面", "caption": "手机端聊天界面" },
+    { "src": "/assets/shots/vinechat/mobile-me.webp", "alt": "VineChat 手机端我的页面", "caption": "手机端「我的」页面" }
+  ],
+  "get": {
+    "kind": "downloads",
+    "title": "获取 VineChat",
+    "note": "当前为公测版本。在线入口直接可用；安装包统一放在 GitHub Releases，发布后会在这里开放下载。",
+    "items": [
+      { "name": "在线访问", "meta": "chat.grapeleafi.top", "href": "https://chat.grapeleafi.top", "primary": true, "note": "网页端直接使用，当前公测可能需要邀请码" },
+      { "name": "Windows 桌面端", "meta": "VineChat-1.0.0-beta-win64.zip · 约 12 MB", "href": "https://github.com/VineTurtleStudio/vine-releases/releases/latest/download/VineChat-1.0.0-beta-win64.zip", "pending": true, "note": "解压即用，需要 WebView2" },
+      { "name": "Android 测试版", "meta": "VineChat-Android.apk · 约 1.2 MB", "href": "https://github.com/VineTurtleStudio/vine-releases/releases/latest/download/VineChat-Android.apk", "pending": true, "note": "Debug 签名，仅供内测" },
+      { "name": "服务端", "meta": "vinechat-server.exe · 约 14 MB（Windows）", "href": "https://github.com/VineTurtleStudio/vine-releases/releases/latest/download/vinechat-server.exe", "pending": true, "note": "自托管服务端，首次启动自动生成数据目录" }
+    ]
+  },
+  "requirements": [
+    "服务端：Windows 10 / 11（当前提供 Windows 构建），单个 vinechat-server.exe，不需要另装数据库或运行时。",
+    "桌面端：Windows 10 / 11，系统自带 WebView2。",
+    "手机端：Android 8.0（API 26）及以上。",
+    "浏览器端：支持 WebCrypto 的现代浏览器；端到端加密需要 HTTPS 或 localhost 安全上下文。"
+  ],
+  "changelog": [
+    { "date": "2026-12-20", "text": "公网入口 chat.grapeleafi.top 上线；注册策略加固：前 10 位免邀请码，之后需要邀请码。" },
+    { "date": "2026-12-20", "text": "新增多账号切换、消息转发、视频消息与可选端到端加密。" },
+    { "date": "2026-12-19", "text": "软件更新中心与 AES-256-GCM 加密备份上线。" }
+  ],
+  "related": ["vinehub", "vinedeck"]
+}

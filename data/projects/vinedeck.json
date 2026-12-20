@@ -1,0 +1,55 @@
+{
+  "slug": "vinedeck",
+  "order": 3,
+  "name": "VineDeck",
+  "subtitle": "自托管设备状态总览台",
+  "tagline": "一个 exe，把本机、服务器、手机收进同一块面板",
+  "family": "tools",
+  "type": "product",
+  "status": "stable",
+  "statusLabel": "v1.0.0 正式版",
+  "version": "1.0.0",
+  "updated": "2026-12-14",
+  "platforms": ["Windows x64 / x86 / ARM64", "Linux amd64 / ARM64"],
+  "stack": ["Go", "单文件 exe", "内置 Web 面板", "插件系统"],
+  "icon": "/assets/icons/vinedeck.png",
+  "repo": "",
+  "summary": "VineDeck 是自托管的设备状态总览台：CPU、内存、磁盘、网络、电量、温度、历史曲线、服务探测、告警与远程命令白名单都在一块面板里。一个 VineDeck.exe 就是全部——双击即起面板，并自动拉起同 exe 的 Host 子进程负责本机采集、桌面助手和动态壁纸；拷到远程机器加 -agent 参数就是采集端。",
+  "highlights": [
+    { "title": "免安装单文件", "desc": "不需要安装、不需要运行时、不需要启动脚本；拷到任意目录双击即可，首次运行自动挑端口、生成令牌并打开浏览器。" },
+    { "title": "本机与远程采集", "desc": "本机直接采集，远程机器加 -agent 参数变成采集端；面板统一展示 CPU、内存、磁盘、网络、电量、温度。" },
+    { "title": "历史曲线与告警", "desc": "指标历史曲线、服务探测与告警配置都在面板内完成。" },
+    { "title": "桌面助手", "desc": "Windows 桌面右下角半透明小窗，环形仪表显示 CPU、内存、在线设备、网络与状态，可拖动，单击打开面板。" },
+    { "title": "动态壁纸与插件", "desc": "内置插件管理与动态壁纸，插件以 zip 包形式分发。" },
+    { "title": "远程接入", "desc": "内置远程接入 Broker；-public 可开放局域网 / 外网访问，配合 HTTPS 与强令牌使用。" },
+    { "title": "五个平台构建", "desc": "Windows x64、x86、ARM64 与 Linux amd64、ARM64 一次给齐。" },
+    { "title": "旧版迁移", "desc": "原 DeviceDeck 的 data 目录直接拷入即可保留令牌、设备列表与告警配置。" }
+  ],
+  "shotsTitle": "",
+  "shotsNote": "",
+  "shots": [],
+  "get": {
+    "kind": "downloads",
+    "title": "下载 VineDeck v1.0.0",
+    "note": "免安装压缩包，解压后运行其中的 VineDeck.exe（Linux 版直接运行可执行文件）。安装包整理上传到 GitHub Releases 后开放下载。",
+    "items": [
+      { "name": "Windows x64", "meta": "VineDeck-v1.0.0-windows-amd64.zip · 4.9 MB", "href": "https://github.com/VineTurtleStudio/vine-releases/releases/latest/download/VineDeck-v1.0.0-windows-amd64.zip", "pending": true, "note": "适用于大多数 64 位 Windows 10 / 11" },
+      { "name": "Windows x86", "meta": "VineDeck-v1.0.0-windows-x86.zip · 4.5 MB", "href": "https://github.com/VineTurtleStudio/vine-releases/releases/latest/download/VineDeck-v1.0.0-windows-x86.zip", "pending": true, "note": "32 位 Windows" },
+      { "name": "Windows ARM64", "meta": "VineDeck-v1.0.0-windows-arm64.zip · 4.4 MB", "href": "https://github.com/VineTurtleStudio/vine-releases/releases/latest/download/VineDeck-v1.0.0-windows-arm64.zip", "pending": true, "note": "ARM 设备上的 Windows" },
+      { "name": "Linux amd64", "meta": "VineDeck-v1.0.0-linux-amd64.zip · 4.7 MB", "href": "https://github.com/VineTurtleStudio/vine-releases/releases/latest/download/VineDeck-v1.0.0-linux-amd64.zip", "pending": true, "note": "x86_64 Linux，面板与采集可用；桌面助手与动态壁纸仅 Windows" },
+      { "name": "Linux ARM64", "meta": "VineDeck-v1.0.0-linux-arm64.zip · 4.2 MB", "href": "https://github.com/VineTurtleStudio/vine-releases/releases/latest/download/VineDeck-v1.0.0-linux-arm64.zip", "pending": true, "note": "ARM64 Linux / 开发板" }
+    ]
+  },
+  "requirements": [
+    "首次运行不需要配置文件：双击后自动选择端口、生成访问令牌并打开浏览器。",
+    "数据目录默认在 exe 同目录的 data/，不可写时回退到 %LOCALAPPDATA%\\VineDeck\\data。",
+    "桌面助手与动态壁纸仅 Windows 可用；Linux 版正常提供面板与采集。",
+    "面板默认只允许本机访问；-public 才会监听 0.0.0.0，请务必配合 HTTPS 与强令牌。",
+    "远程采集端：把同一个可执行文件拷到目标机器，加 -agent 参数运行。"
+  ],
+  "changelog": [
+    { "date": "2026-12-14", "text": "v1.0.0 发布，Windows x64 / x86 / ARM64 与 Linux amd64 / ARM64 五个平台构建就绪。" },
+    { "date": "2026-12-14", "text": "由 DeviceDeck v0.5.0 重命名并改为免安装单文件；新增桌面助手、动态壁纸与插件管理。" }
+  ],
+  "related": ["vinechat", "vinehub"]
+}

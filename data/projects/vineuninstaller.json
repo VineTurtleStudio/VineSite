@@ -1,0 +1,41 @@
+{
+  "slug": "vineuninstaller",
+  "order": 11,
+  "name": "VineUninstaller",
+  "subtitle": "Linux 应用卸载与残留清理",
+  "tagline": "把散落在各个包管理器里的软件列到同一张清单里",
+  "family": "tools",
+  "type": "project",
+  "status": "wip",
+  "statusLabel": "开发中 · Linux",
+  "version": "dev",
+  "updated": "2026-12-18",
+  "platforms": ["Linux（Debian / Ubuntu 系最佳）"],
+  "stack": ["Tauri 2", "Rust", "React"],
+  "icon": "/assets/icons/vineuninstaller.png",
+  "repo": "https://github.com/VineTurtleStudio/VineUninstaller",
+  "summary": "一个 Tauri 桌面前端加 Rust 后端的小工具，把 Linux 上散落在各个包管理器里的软件列到同一张清单里，卸载后顺手清掉残留的配置、缓存与图标。",
+  "highlights": [
+    { "title": "六种来源统一清单", "desc": "APT / dpkg、Flatpak（user 与 system 两种安装域）、Snap、AppImage、Docker、APM。" },
+    { "title": "分组与搜索", "desc": "default 只列用户级软件，advanced 列全部；搜索框按名称过滤，点开可看详情与占用空间。" },
+    { "title": "残留清理", "desc": "卸载后顺手清掉残留的配置、缓存与图标。" },
+    { "title": "包数据库重载", "desc": "含 apt 数据库重载，软件重装后仍能识别。" }
+  ],
+  "progress": [
+    { "done": true, "text": "六种来源扫描与统一清单" },
+    { "done": true, "text": "分组列表、搜索与详情" },
+    { "done": true, "text": "卸载与残留清理" },
+    { "done": false, "text": "公开安装包（deb / AppImage）" },
+    { "done": false, "text": "界面截图与规范图标" }
+  ],
+  "shots": [],
+  "get": {
+    "kind": "none",
+    "title": "源码与构建",
+    "note": "源码在 GitHub 公开，面向 Linux 桌面；安装包整理后开放下载。",
+    "items": [
+      { "name": "源码仓库", "meta": "github.com/VineTurtleStudio/VineUninstaller", "href": "https://github.com/VineTurtleStudio/VineUninstaller", "primary": true, "note": "Tauri 2 + Rust" }
+    ]
+  },
+  "related": ["vinedeck", "vinehub"]
+}

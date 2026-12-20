@@ -1,0 +1,8 @@
+# 构建产物（由 scripts/build.mjs 生成，不入库；GitHub Pages 走 Actions 或本地构建后推送）
+# 说明：当前按“提交构建产物到仓库、Pages 直接托管 main 分支根目录”的方式部署，所以下面这些不忽略。
+node_modules/
+.DS_Store
+Thumbs.db
+*.log
+.vscode/
+.idea/

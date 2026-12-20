@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Vine 系列">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#23614A"/>
+      <stop offset="1" stop-color="#0B2418"/>
+    </linearGradient>
+    <linearGradient id="leaf" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFDF4"/>
+      <stop offset="1" stop-color="#E9DFC6"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="15" fill="url(#bg)"/>
+  <path d="M32 9.5c6.6 8.4 15 12.4 23 13.2-2.8 15.6-10.6 26.4-23 30.3-12.4-3.9-20.2-14.7-23-30.3 8-.8 16.4-4.8 23-13.2z" fill="url(#leaf)"/>
+  <path d="M32 17v33M32 29.5l-8.5-6.2M32 29.5l8.5-6.2M32 38.5l-7-5.2M32 38.5l7-5.2" fill="none" stroke="#1C5A40" stroke-width="2.6" stroke-linecap="round" opacity=".85"/>
+  <circle cx="32" cy="50.5" r="2.6" fill="#D9B65A"/>
+</svg>

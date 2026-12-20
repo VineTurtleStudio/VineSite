@@ -1,0 +1,42 @@
+{
+  "slug": "vinefolio",
+  "order": 10,
+  "name": "VineFolio",
+  "subtitle": "藤页工坊 · 扫描书页整理",
+  "tagline": "把扫描书页整理成 CBZ / PDF / EPUB 的 Windows 绿色版工具",
+  "family": "reading",
+  "type": "project",
+  "status": "beta",
+  "statusLabel": "开发版 · 免安装",
+  "version": "0.x",
+  "updated": "2026-12-15",
+  "platforms": ["Windows（免安装绿色版）"],
+  "stack": ["Python", "PyInstaller", "模块化功能包"],
+  "icon": "/assets/icons/vinefolio.png",
+  "repo": "",
+  "summary": "VineFolio 面向扫描书页整理：功能卡片式工具箱，每个功能是独立包，通过共享数据总线交接；默认不动源文件，产物可审计、可回退。",
+  "highlights": [
+    { "title": "功能卡片工具箱", "desc": "打开即见全部工具，点卡片直接进入；功能可单独使用，也可通过共享作业数据自由组合。" },
+    { "title": "图片加工", "desc": "压缩转码（五种自动模式加手动预设、透明图 / GIF 保护）、智能方案与逐页预览。" },
+    { "title": "打包成册", "desc": "CBZ / PDF / EPUB 3 / 散图 / ZIP 多格式输出，支持目录镜像、RTL 与语言设置。" },
+    { "title": "批量改名", "desc": "投放区分桶、模板语法、智能预分桶、一次预检、两阶段落盘、撤销与 CSV 记录。" },
+    { "title": "质检审计", "desc": "manifest.csv 加四项校验、QC 报告，交付结果可追溯。" },
+    { "title": "源只读铁律", "desc": "所有操作默认不动源文件；原地改名或写回必须显式选择并二次确认，带撤销日志。" },
+    { "title": "阶段式流程", "desc": "改上游只把下游标为待更新，不删产物；封存页集可以被打包反复消费，不重复处理。" }
+  ],
+  "progress": [
+    { "done": true, "text": "五个功能包：图片加工、批量改名、笔记、质检、打包" },
+    { "done": true, "text": "功能卡片工具箱与经典工作台" },
+    { "done": true, "text": "免安装绿色版打包（PyInstaller）" },
+    { "done": false, "text": "发行包上传与公开下载" },
+    { "done": false, "text": "界面截图与规范图标" }
+  ],
+  "shots": [],
+  "get": {
+    "kind": "none",
+    "title": "暂未发布",
+    "note": "绿色版已经可以打包运行，安装包整理后开放下载。",
+    "items": []
+  },
+  "related": ["vinereader", "vineflow"]
+}

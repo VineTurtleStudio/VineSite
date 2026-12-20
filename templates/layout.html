@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{title}}</title>
+  <meta name="description" content="{{description}}">
+  <link rel="canonical" href="{{canonical}}">
+  <meta property="og:type" content="{{ogType}}">
+  <meta property="og:site_name" content="{{siteName}}">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:title" content="{{title}}">
+  <meta property="og:description" content="{{description}}">
+  <meta property="og:url" content="{{canonical}}">
+  <meta property="og:image" content="{{ogImage}}">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="{{themeColor}}">
+  <link rel="icon" type="image/svg+xml" href="/assets/brand/mark.svg">
+  <link rel="stylesheet" href="/assets/css/site.css">
+  {{extraHead}}
+</head>
+<body class="{{bodyClass}}">
+  <a class="skip-link" href="#main">跳到正文</a>
+  {{header}}
+  <main id="main">
+{{content}}
+  </main>
+  {{footer}}
+  <div class="lightbox" id="lightbox" hidden aria-hidden="true" role="dialog" aria-modal="true" aria-label="截图预览">
+    <button class="lightbox-close" type="button" aria-label="关闭预览">×</button>
+    <button class="lightbox-nav lightbox-prev" type="button" aria-label="上一张">‹</button>
+    <figure class="lightbox-figure">
+      <img class="lightbox-img" src="" alt="">
+      <figcaption class="lightbox-caption"></figcaption>
+    </figure>
+    <button class="lightbox-nav lightbox-next" type="button" aria-label="下一张">›</button>
+  </div>
+  <script src="/assets/js/site.js" defer></script>
+</body>
+</html>

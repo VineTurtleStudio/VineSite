@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>VineDeck — 自托管设备状态总览台 · Vine 系列</title>
+  <meta name="description" content="一个 exe，把本机、服务器、手机收进同一块面板。VineDeck 是自托管的设备状态总览台：CPU、内存、磁盘、网络、电量、温度、历史曲线、服务探测、告警与远程命令白名单都在一块面板里。一个 VineDeck">
+  <link rel="canonical" href="https://vine.grapeleafi.top/projects/vinedeck/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Vine 系列">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:title" content="VineDeck — 自托管设备状态总览台 · Vine 系列">
+  <meta property="og:description" content="一个 exe，把本机、服务器、手机收进同一块面板。VineDeck 是自托管的设备状态总览台：CPU、内存、磁盘、网络、电量、温度、历史曲线、服务探测、告警与远程命令白名单都在一块面板里。一个 VineDeck">
+  <meta property="og:url" content="https://vine.grapeleafi.top/projects/vinedeck/">
+  <meta property="og:image" content="https://vine.grapeleafi.top/assets/og/vinedeck.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#12271C">
+  <link rel="icon" type="image/svg+xml" href="/assets/brand/mark.svg">
+  <link rel="stylesheet" href="/assets/css/site.css">
+  
+</head>
+<body class="page-detail family-tools">
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="/" aria-label="Vine 系列首页">
+        <img src="/assets/brand/mark.svg" width="34" height="34" alt="">
+        <span class="brand-text"><strong>Vine</strong> 系列</span>
+      </a>
+      <nav class="site-nav" aria-label="产品分类">
+        <a href="/#reading">阅读 · 文档 · 计划</a>
+      <a href="/#tools">协作 · 系统 · 文件工具</a>
+      <a href="/#creative">媒体 · 桌面 · 创作</a>
+        <a class="nav-out" href="https://grapeleafi.top" target="_blank" rel="noopener noreferrer">藤栖龟舍 <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+<div class="detail family-tools">
+      <header class="detail-hero">
+        <div class="wrap">
+          <nav class="crumbs" aria-label="面包屑">
+            <a href="/">Vine 系列</a><span aria-hidden="true">/</span><a href="/#tools">协作 · 系统 · 文件工具</a><span aria-hidden="true">/</span><span>VineDeck</span>
+          </nav>
+          <div class="detail-hero-inner">
+            <img class="detail-icon" src="/assets/icons/vinedeck.png" width="128" height="128" alt="VineDeck 图标">
+            <div class="detail-head">
+              <div class="detail-title-row">
+                <h1>VineDeck</h1>
+                <span class="status status-stable">v1.0.0 正式版</span>
+              </div>
+              <p class="detail-sub">自托管设备状态总览台</p>
+              <p class="detail-tagline">一个 exe，把本机、服务器、手机收进同一块面板</p>
+              <div class="chips"><span class="chip">Windows x64 / x86 / ARM64</span><span class="chip">Linux amd64 / ARM64</span></div>
+              <div class="cta-row"><a class="btn btn-ghost" href="#get">获取方式</a></div>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <section class="section section-intro">
+        <div class="wrap narrow">
+          <p class="lead">VineDeck 是自托管的设备状态总览台：CPU、内存、磁盘、网络、电量、温度、历史曲线、服务探测、告警与远程命令白名单都在一块面板里。一个 VineDeck.exe 就是全部——双击即起面板，并自动拉起同 exe 的 Host 子进程负责本机采集、桌面助手和动态壁纸；拷到远程机器加 -agent 参数就是采集端。</p>
+          <dl class="meta-row"><div><dt>分类</dt><dd>协作 · 系统 · 文件工具</dd></div><div><dt>版本</dt><dd>1.0.0</dd></div><div><dt>最近更新</dt><dd>2026-12-14</dd></div><div><dt>技术栈</dt><dd>Go · 单文件 exe · 内置 Web 面板 · 插件系统</dd></div></dl>
+        </div>
+      </section>
+
+<section class="section" id="features">
+        <div class="wrap">
+          <h2 class="section-title">核心功能</h2>
+          <div class="feature-grid">
+            <article class="feature">
+              <span class="feature-no">01</span>
+              <div>
+                <h3>免安装单文件</h3>
+                <p>不需要安装、不需要运行时、不需要启动脚本；拷到任意目录双击即可，首次运行自动挑端口、生成令牌并打开浏览器。</p>
+              </div>
+            </article>
+            <article class="feature">
+              <span class="feature-no">02</span>
+              <div>
+                <h3>本机与远程采集</h3>
+                <p>本机直接采集，远程机器加 -agent 参数变成采集端；面板统一展示 CPU、内存、磁盘、网络、电量、温度。</p>
+              </div>
+            </article>
+            <article class="feature">
+              <span class="feature-no">03</span>
+              <div>
+                <h3>历史曲线与告警</h3>
+                <p>指标历史曲线、服务探测与告警配置都在面板内完成。</p>
+              </div>
+            </article>
+            <article class="feature">
+              <span class="feature-no">04</span>
+              <div>
+                <h3>桌面助手</h3>
+                <p>Windows 桌面右下角半透明小窗，环形仪表显示 CPU、内存、在线设备、网络与状态，可拖动，单击打开面板。</p>
+              </div>
+            </article>
+            <article class="feature">
+              <span class="feature-no">05</span>
+              <div>
+                <h3>动态壁纸与插件</h3>
+                <p>内置插件管理与动态壁纸，插件以 zip 包形式分发。</p>
+              </div>
+            </article>
+            <article class="feature">
+              <span class="feature-no">06</span>
+              <div>
+                <h3>远程接入</h3>
+                <p>内置远程接入 Broker；-public 可开放局域网 / 外网访问，配合 HTTPS 与强令牌使用。</p>
+              </div>
+            </article>
+            <article class="feature">
+              <span class="feature-no">07</span>
+              <div>
+                <h3>五个平台构建</h3>
+                <p>Windows x64、x86、ARM64 与 Linux amd64、ARM64 一次给齐。</p>
+              </div>
+            </article>
+            <article class="feature">
+              <span class="feature-no">08</span>
+              <div>
+                <h3>旧版迁移</h3>
+                <p>原 DeviceDeck 的 data 目录直接拷入即可保留令牌、设备列表与告警配置。</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="get">
+        <div class="wrap">
+          <h2 class="section-title">下载 VineDeck v1.0.0</h2>
+          <p class="section-note">免安装压缩包，解压后运行其中的 VineDeck.exe（Linux 版直接运行可执行文件）。安装包整理上传到 GitHub Releases 后开放下载。</p>
+          <ul class="dl-list">
+          <li class="dl-row dl-pending">
+            <div class="dl-main">
+              <p class="dl-name">Windows x64</p>
+              <p class="dl-meta">VineDeck-v1.0.0-windows-amd64.zip · 4.9 MB</p>
+              <p class="dl-note">适用于大多数 64 位 Windows 10 / 11</p>
+            </div>
+            <span class="btn btn-disabled" aria-disabled="true">即将开放</span>
+          </li>
+          <li class="dl-row dl-pending">
+            <div class="dl-main">
+              <p class="dl-name">Windows x86</p>
+              <p class="dl-meta">VineDeck-v1.0.0-windows-x86.zip · 4.5 MB</p>
+              <p class="dl-note">32 位 Windows</p>
+            </div>
+            <span class="btn btn-disabled" aria-disabled="true">即将开放</span>
+          </li>
+          <li class="dl-row dl-pending">
+            <div class="dl-main">
+              <p class="dl-name">Windows ARM64</p>
+              <p class="dl-meta">VineDeck-v1.0.0-windows-arm64.zip · 4.4 MB</p>
+              <p class="dl-note">ARM 设备上的 Windows</p>
+            </div>
+            <span class="btn btn-disabled" aria-disabled="true">即将开放</span>
+          </li>
+          <li class="dl-row dl-pending">
+            <div class="dl-main">
+              <p class="dl-name">Linux amd64</p>
+              <p class="dl-meta">VineDeck-v1.0.0-linux-amd64.zip · 4.7 MB</p>
+              <p class="dl-note">x86_64 Linux，面板与采集可用；桌面助手与动态壁纸仅 Windows</p>
+            </div>
+            <span class="btn btn-disabled" aria-disabled="true">即将开放</span>
+          </li>
+          <li class="dl-row dl-pending">
+            <div class="dl-main">
+              <p class="dl-name">Linux ARM64</p>
+              <p class="dl-meta">VineDeck-v1.0.0-linux-arm64.zip · 4.2 MB</p>
+              <p class="dl-note">ARM64 Linux / 开发板</p>
+            </div>
+            <span class="btn btn-disabled" aria-disabled="true">即将开放</span>
+          </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section" id="requirements">
+        <div class="wrap narrow">
+          <h2 class="section-title">系统要求与说明</h2>
+          <ul class="plain-list">
+            <li>首次运行不需要配置文件：双击后自动选择端口、生成访问令牌并打开浏览器。</li>
+            <li>数据目录默认在 exe 同目录的 data/，不可写时回退到 %LOCALAPPDATA%\VineDeck\data。</li>
+            <li>桌面助手与动态壁纸仅 Windows 可用；Linux 版正常提供面板与采集。</li>
+            <li>面板默认只允许本机访问；-public 才会监听 0.0.0.0，请务必配合 HTTPS 与强令牌。</li>
+            <li>远程采集端：把同一个可执行文件拷到目标机器，加 -agent 参数运行。</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section" id="changelog">
+        <div class="wrap narrow">
+          <h2 class="section-title">版本与近期更新</h2>
+          <ol class="timeline">
+            <li>
+              <time>2026-12-14</time>
+              <p>v1.0.0 发布，Windows x64 / x86 / ARM64 与 Linux amd64 / ARM64 五个平台构建就绪。</p>
+            </li>
+            <li>
+              <time>2026-12-14</time>
+              <p>由 DeviceDeck v0.5.0 重命名并改为免安装单文件；新增桌面助手、动态壁纸与插件管理。</p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="section" id="related">
+        <div class="wrap">
+          <h2 class="section-title">相关项目</h2>
+          <div class="card-grid card-grid-3">
+            <a class="pcard family-tools pcard-compact" href="/projects/vinechat/">
+      <div class="pcard-top">
+        <img class="pcard-icon" src="/assets/icons/vinechat.png" width="64" height="64" alt="" loading="lazy">
+        <span class="status status-beta" title="测试版">1.0.0-beta 公测中</span>
+      </div>
+      <div class="pcard-body">
+        <h3 class="pcard-name">VineChat</h3>
+        <p class="pcard-sub">局域网即时通讯</p>
+        <p class="pcard-tagline">一台自己的服务器，一套像 QQ 一样的聊天工具</p>
+      </div>
+      <div class="pcard-foot">
+        <div class="pcard-chips"><span class="chip">Windows</span><span class="chip">Android</span><span class="chip">Web</span><span class="chip chip-more">+1</span></div>
+        <span class="pcard-go" aria-hidden="true">查看 <span>→</span></span>
+      </div>
+    </a>
+            <a class="pcard family-tools pcard-compact" href="/projects/vinehub/">
+      <div class="pcard-top">
+        <img class="pcard-icon" src="/assets/icons/vinehub.png" width="64" height="64" alt="" loading="lazy">
+        <span class="status status-beta" title="测试版">开发版 · 开源</span>
+      </div>
+      <div class="pcard-body">
+        <h3 class="pcard-name">VineHub</h3>
+        <p class="pcard-sub">藤巢 · 文件工具主面板</p>
+        <p class="pcard-tagline">把一堆文件类工具收进一个主面板，每个工具也能单独跑</p>
+      </div>
+      <div class="pcard-foot">
+        <div class="pcard-chips"><span class="chip">Windows</span><span class="chip">macOS</span><span class="chip">Linux</span></div>
+        <span class="pcard-go" aria-hidden="true">查看 <span>→</span></span>
+      </div>
+    </a>
+          </div>
+        </div>
+      </section>
+    </div>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"VineDeck","description":"一个 exe，把本机、服务器、手机收进同一块面板","url":"https://vine.grapeleafi.top/projects/vinedeck/","image":"https://vine.grapeleafi.top/assets/icons/vinedeck.png","operatingSystem":"Windows x64 / x86 / ARM64, Linux amd64 / ARM64","applicationCategory":"UtilitiesApplication","inLanguage":"zh-CN","softwareVersion":"1.0.0"}</script>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div class="footer-about">
+        <p class="footer-brand">Vine 系列 · VineTurtle Studio</p>
+        <p class="footer-note">本地优先的桌面、移动与自托管工具。数据留在自己手里。</p>
+      </div>
+      <div class="footer-links">
+        <a href="https://grapeleafi.top" target="_blank" rel="noopener noreferrer">藤栖龟舍</a>
+        <a href="https://github.com/VineTurtleStudio" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="/sitemap.xml">站点地图</a>
+      </div>
+    </div>
+    <p class="wrap footer-copy">© 2026 VineTurtle Studio · vine.grapeleafi.top</p>
+  </footer>
+  <div class="lightbox" id="lightbox" hidden aria-hidden="true" role="dialog" aria-modal="true" aria-label="截图预览">
+    <button class="lightbox-close" type="button" aria-label="关闭预览">×</button>
+    <button class="lightbox-nav lightbox-prev" type="button" aria-label="上一张">‹</button>
+    <figure class="lightbox-figure">
+      <img class="lightbox-img" src="" alt="">
+      <figcaption class="lightbox-caption"></figcaption>
+    </figure>
+    <button class="lightbox-nav lightbox-next" type="button" aria-label="下一张">›</button>
+  </div>
+  <script src="/assets/js/site.js" defer></script>
+</body>
+</html>

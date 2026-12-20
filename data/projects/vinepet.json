@@ -1,0 +1,45 @@
+{
+  "slug": "vinepet",
+  "order": 6,
+  "name": "VinePet",
+  "subtitle": "桌面宠物",
+  "tagline": "一只住在桌面上的 2D 宠物，安静地走来走去",
+  "family": "creative",
+  "type": "project",
+  "status": "wip",
+  "statusLabel": "开发中",
+  "version": "0.x",
+  "updated": "2026-12-18",
+  "platforms": ["Windows", "macOS", "Linux"],
+  "stack": ["Tauri 2", "React", "TypeScript", "Rust"],
+  "icon": "/assets/icons/vinepet.png",
+  "repo": "https://github.com/VineTurtleStudio/VinePet",
+  "summary": "用 Tauri 2 + React + TypeScript 做的桌面宠物：透明无边框窗口、帧动画状态机、像素级点击穿透、可导入的宠物包，以及一套沙箱化的插件系统。不读取屏幕内容、不上传数据、不消耗模型 Token——它只是一只在桌面上走来走去的小动物，以及一层你可以自己扩展的插件壳。",
+  "highlights": [
+    { "title": "透明无边框窗口", "desc": "无标题栏、可拖拽，位置与大小记忆。" },
+    { "title": "帧动画状态机", "desc": "待机、移动、互动等状态自动切换。" },
+    { "title": "像素级点击穿透", "desc": "只有落在宠物身上的点击才被接收，其余交给桌面。" },
+    { "title": "宠物包导入", "desc": "zip 形式的宠物包，包含贴图与动作定义；支持 GIF 导入。" },
+    { "title": "沙箱插件", "desc": "插件只能通过声明过的能力访问外部，避免任意文件读写。" },
+    { "title": "可选 AI 聊天", "desc": "独立插件：只有主动启用并填入自己的 API Key 后才会联网，可接 GLM、DeepSeek 等 OpenAI 兼容接口。" },
+    { "title": "开机自启与托盘", "desc": "托盘菜单、开机自启、跨屏拖动时自动校正位置。" }
+  ],
+  "progress": [
+    { "done": true, "text": "透明无边框窗口与像素级点击穿透" },
+    { "done": true, "text": "帧动画状态机与宠物包导入" },
+    { "done": true, "text": "沙箱插件与可选 AI 聊天插件" },
+    { "done": true, "text": "开机自启、托盘菜单与多显示器支持" },
+    { "done": false, "text": "新版应用图标替换（旧角色头像停用）" },
+    { "done": false, "text": "打包发布与首次公开版本" }
+  ],
+  "shots": [],
+  "get": {
+    "kind": "none",
+    "title": "源码与构建",
+    "note": "项目仍在开发中，尚未发布安装包。可以先从 GitHub 获取源码，按 README 用 Tauri 2 构建。",
+    "items": [
+      { "name": "源码仓库", "meta": "github.com/VineTurtleStudio/VinePet", "href": "https://github.com/VineTurtleStudio/VinePet", "primary": true, "note": "Tauri 2 + React + TypeScript" }
+    ]
+  },
+  "related": ["vineplayer", "vinescore"]
+}

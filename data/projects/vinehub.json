@@ -1,0 +1,57 @@
+{
+  "slug": "vinehub",
+  "order": 4,
+  "name": "VineHub",
+  "subtitle": "藤巢 · 文件工具主面板",
+  "tagline": "把一堆文件类工具收进一个主面板，每个工具也能单独跑",
+  "family": "tools",
+  "type": "product",
+  "status": "beta",
+  "statusLabel": "开发版 · 开源",
+  "version": "dev",
+  "updated": "2026-12-18",
+  "platforms": ["Windows", "macOS", "Linux"],
+  "stack": ["Tauri 2", "React 19", "Rust", "Cargo workspace"],
+  "icon": "/assets/icons/vinehub.png",
+  "repo": "https://github.com/VineTurtleStudio/VineHub",
+  "summary": "VineHub 是一个 monorepo：一个统一主面板 vine-hub，加一组各自独立可运行的桌面文件工具。插件化只是给每个工具增加「被宿主编排」的能力——hub 不存在时，每个工具照常双击运行。",
+  "highlights": [
+    { "title": "单窗口主面板", "desc": "单窗口加 iframe 面板与 sidecar 插件调度，所有子工具在同一个窗口里切换。" },
+    { "title": "每个工具都能单独跑", "desc": "hub 不存在时，每个子工具照常双击运行；插件化只是多一层「被宿主编排」的能力。" },
+    { "title": "统一仓库", "desc": "Cargo workspace 加多个 Vite 前端，一条 cargo build 就能编译整个 Rust 侧。" },
+    { "title": "覆盖文件全链路", "desc": "从媒体资产管理、整理归档、同步备份，到损坏检测、转移校验与文件摆渡，一条流程里的常用工具都在这里。" }
+  ],
+  "apps": [
+    { "name": "VineHub", "role": "宿主主面板", "desc": "单窗口 + iframe 面板 + sidecar 插件调度", "form": "Tauri 2 + React 19", "state": "可用" },
+    { "name": "VinePulse", "role": "文件损坏检测", "desc": "图片 / 音视频 / 文档 / 压缩包 / 数据库，支持哈希清单比对与盲检", "form": "Tauri 2", "state": "可用" },
+    { "name": "VinePress", "role": "文件整理与批量归档", "desc": "识别 9 类目录，按最小压缩单位批量导出", "form": "Tauri 2 + Rust + TS", "state": "可用" },
+    { "name": "VineSync", "role": "文件夹同步备份", "desc": "Windows 文件夹镜像式同步备份", "form": "Tauri 2 + React + Rust", "state": "可用" },
+    { "name": "VineCurator", "role": "本地媒体资产管理", "desc": "层级分类、标签、智能集合、全文检索", "form": "Tauri 2 + TS", "state": "可用" },
+    { "name": "VineSeal", "role": "转移校验", "desc": "复制 / 移动后哈希校验，校验不过绝不删源", "form": "Rust 单 exe", "state": "可用" },
+    { "name": "VineFerry", "role": "文件摆渡", "desc": "类资源管理器的双栏面板加转移校验", "form": "Rust + egui", "state": "可用" },
+    { "name": "VineCursor", "role": "光标 / 指针编辑", "desc": "光标与鼠标指针编辑工具", "form": "Tauri 2", "state": "开发中" }
+  ],
+  "shotsTitle": "",
+  "shotsNote": "",
+  "shots": [],
+  "get": {
+    "kind": "downloads",
+    "title": "获取 VineHub",
+    "note": "源码在 GitHub 公开，可按仓库说明一次构建整套 workspace。便携版与安装包整理后放到 GitHub Releases。",
+    "items": [
+      { "name": "源码仓库", "meta": "github.com/VineTurtleStudio/VineHub", "href": "https://github.com/VineTurtleStudio/VineHub", "primary": true, "note": "含各子应用的构建说明" },
+      { "name": "VineSync 便携版", "meta": "vinesync-portable · Windows", "href": "https://github.com/VineTurtleStudio/vine-releases/releases/latest/download/VineSync-portable-win64.zip", "pending": true, "note": "发布后开放下载" }
+    ]
+  },
+  "requirements": [
+    "构建环境：Node.js ≥ 20（建议 20 / 22 LTS）、Rust ≥ 1.85（workspace 使用 edition 2024）。",
+    "系统：Windows 10 / 11（需 WebView2 与 MSVC 生成工具）、macOS 13+、Ubuntu 22+。",
+    "从源码运行：先 cargo build 确认 Rust 侧能编译，再进入对应 apps/<name> 目录 npm install && npm run tauri dev。",
+    "打包：在对应应用目录执行 npm run tauri build。"
+  ],
+  "changelog": [
+    { "date": "2026-12-18", "text": "显示名统一为 Vine 系列；VineCursor 完成改名并入 monorepo。" },
+    { "date": "2026-12-18", "text": "VineSync 便携版整理完成。" }
+  ],
+  "related": ["vinechat", "vinedeck", "vineflow"]
+}

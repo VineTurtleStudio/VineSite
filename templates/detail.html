@@ -1,0 +1,32 @@
+<div class="detail family-{{family}}">
+      <header class="detail-hero">
+        <div class="wrap">
+          <nav class="crumbs" aria-label="面包屑">
+            <a href="/">Vine 系列</a><span aria-hidden="true">/</span><a href="/#{{family}}">{{familyName}}</a><span aria-hidden="true">/</span><span>{{name}}</span>
+          </nav>
+          <div class="detail-hero-inner">
+            <img class="detail-icon" src="{{icon}}" width="128" height="128" alt="{{name}} 图标">
+            <div class="detail-head">
+              <div class="detail-title-row">
+                <h1>{{name}}</h1>
+                <span class="status status-{{status}}">{{statusLabel}}</span>
+              </div>
+              <p class="detail-sub">{{subtitle}}</p>
+              <p class="detail-tagline">{{tagline}}</p>
+              <div class="chips">{{platformChips}}</div>
+              <div class="cta-row">{{ctas}}</div>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <section class="section section-intro">
+        <div class="wrap narrow">
+          <p class="lead">{{summary}}</p>
+          <dl class="meta-row">{{metaRow}}</dl>
+        </div>
+      </section>
+
+{{body}}
+    </div>
+    {{jsonld}}

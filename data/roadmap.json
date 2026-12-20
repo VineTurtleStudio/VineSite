@@ -1,0 +1,22 @@
+{
+  "heading": "还在路上",
+  "note": "下面这些项目还没有到能单独开页的阶段，先在这里留个位置。",
+  "items": [
+    {
+      "name": "VineSinitic",
+      "subtitle": "治世 · 城建模拟原型",
+      "desc": "Godot 4 上的 2D 等距城建模拟原型，已经是一个能玩的垂直切片：16 种建筑、13 个随机事件、4 张剧本地图和无尽模式。",
+      "meta": "原型 · Godot 4.7",
+      "icon": "/assets/icons/vinesinitic.png",
+      "family": "creative"
+    },
+    {
+      "name": "VinePlan",
+      "subtitle": "计划与待办",
+      "desc": "Android 端的计划 / 待办应用，筹备中。",
+      "meta": "筹备中",
+      "icon": "",
+      "family": "reading"
+    }
+  ]
+}

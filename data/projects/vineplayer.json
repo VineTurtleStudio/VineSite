@@ -1,0 +1,44 @@
+{
+  "slug": "vineplayer",
+  "order": 7,
+  "name": "VinePlayer",
+  "subtitle": "本地音视频播放器",
+  "tagline": "基于 FFmpeg 的本地播放器，还有一个能拎出来的迷你窗口",
+  "family": "creative",
+  "type": "project",
+  "status": "wip",
+  "statusLabel": "0.3.0 · 开发中",
+  "version": "0.3.0",
+  "updated": "2026-12-18",
+  "platforms": ["Windows", "Linux", "macOS"],
+  "stack": ["Tauri 2", "Rust", "FFmpeg", "原生 HTML / CSS / JS"],
+  "icon": "/assets/icons/vineplayer.png",
+  "repo": "https://github.com/VineTurtleStudio/VinePlayer",
+  "summary": "VinePlayer 是 Tauri 2 + Rust 写的桌面播放器。前端是原生 HTML / CSS / JavaScript，没有打包器；后端负责解码调度、本地流服务和元数据读取。音视频文件只在本机读取，不联网、不上传。",
+  "highlights": [
+    { "title": "原生前端，无打包器", "desc": "界面用原生 HTML / CSS / JavaScript 写，启动路径短，调试直接。" },
+    { "title": "FFmpeg sidecar", "desc": "非原生格式交给随应用分发的 ffmpeg / ffprobe 静态二进制处理。" },
+    { "title": "本地流服务", "desc": "后端负责解码调度、本地流服务与元数据读取，文件只在本机读取。" },
+    { "title": "播放列表持久化", "desc": "播放列表保存与恢复。" },
+    { "title": "字幕轨道", "desc": "支持字幕轨道切换。" },
+    { "title": "托盘与迷你播放器", "desc": "系统托盘控制，以及可以拎出来的透明无边框迷你播放器窗口。" }
+  ],
+  "progress": [
+    { "done": true, "text": "音频 / 视频播放" },
+    { "done": true, "text": "播放列表持久化" },
+    { "done": true, "text": "字幕轨道" },
+    { "done": true, "text": "系统托盘与迷你播放器" },
+    { "done": false, "text": "公开发行包（需随包分发 FFmpeg sidecar）" },
+    { "done": false, "text": "界面截图与规范图标" }
+  ],
+  "shots": [],
+  "get": {
+    "kind": "none",
+    "title": "源码与构建",
+    "note": "版本 0.3.0，暂未发布安装包。构建前需要先按仓库说明准备 FFmpeg / ffprobe sidecar。",
+    "items": [
+      { "name": "源码仓库", "meta": "github.com/VineTurtleStudio/VinePlayer", "href": "https://github.com/VineTurtleStudio/VinePlayer", "primary": true, "note": "含 FFmpeg sidecar 准备说明" }
+    ]
+  },
+  "related": ["vinepet", "vinescore"]
+}

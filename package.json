@@ -1,0 +1,16 @@
+{
+  "name": "vine-site",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Vine 系列子站（vine.grapeleafi.top）——零依赖静态站",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "check": "node scripts/check.mjs",
+    "og": "pwsh -File scripts/tools/make-og.ps1",
+    "serve": "node scripts/serve.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

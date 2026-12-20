@@ -1,0 +1,41 @@
+{
+  "name": "Vine 系列",
+  "title": "Vine 系列 — VineTurtle Studio",
+  "description": "VineTurtle Studio 的 Vine 系列产品：本地优先的桌面、移动与自托管工具。",
+  "url": "https://vine.grapeleafi.top",
+  "mainSite": {
+    "name": "藤栖龟舍",
+    "url": "https://grapeleafi.top"
+  },
+  "org": {
+    "name": "VineTurtle Studio",
+    "github": "https://github.com/VineTurtleStudio"
+  },
+  "releasesRepo": "https://github.com/VineTurtleStudio/vine-releases/releases/latest/download",
+  "families": {
+    "reading": {
+      "name": "阅读 · 文档 · 计划",
+      "en": "Reading & Docs",
+      "tagline": "把书、文档和计划留在自己手里",
+      "color": "#175345",
+      "colorDeep": "#061C17",
+      "accent": "#8E6BA3"
+    },
+    "tools": {
+      "name": "协作 · 系统 · 文件工具",
+      "en": "Tools & Systems",
+      "tagline": "文件、设备与沟通，自己托管",
+      "color": "#293873",
+      "colorDeep": "#080D24",
+      "accent": "#D9B65A"
+    },
+    "creative": {
+      "name": "媒体 · 桌面 · 创作",
+      "en": "Media & Creation",
+      "tagline": "播放、桌面陪伴与创作工具",
+      "color": "#4C2244",
+      "colorDeep": "#150818",
+      "accent": "#D9822B"
+    }
+  }
+}

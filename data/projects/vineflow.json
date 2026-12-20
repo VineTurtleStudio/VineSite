@@ -1,0 +1,44 @@
+{
+  "slug": "vineflow",
+  "order": 8,
+  "name": "VineFlow",
+  "subtitle": "本地项目管理",
+  "tagline": "零账号、零上传的项目管理，局域网里像云一样协作",
+  "family": "reading",
+  "type": "project",
+  "status": "beta",
+  "statusLabel": "开发版 · 开源",
+  "version": "dev",
+  "updated": "2026-12-18",
+  "platforms": ["Windows", "macOS", "Linux"],
+  "stack": ["Tauri 2", "React", "Rust", "Markdown / YAML"],
+  "icon": "/assets/icons/vineflow.png",
+  "repo": "https://github.com/VineTurtleStudio/VineFlow",
+  "summary": "VineFlow 的项目数据是你能直接打开、能用 Git 管的 Markdown / YAML 文件，全部留在自己的设备上；同一局域网内的设备加密配对后可以增量同步。",
+  "highlights": [
+    { "title": "纯文本即数据库", "desc": "项目目录里就是 project.yaml、tasks.md 和 notes/，人类可读，可以直接进 Git 做版本管理。" },
+    { "title": "表单与 YAML 双模式", "desc": "新建项目用表单填名称、负责人、起止时间；需要更细的控制时切到 YAML 直接改字段。" },
+    { "title": "任务看板", "desc": "任务卡片拖动排序，状态在「进行中 / 完成 / 阻塞」之间切换。" },
+    { "title": "局域网配对同步", "desc": "两台设备在同一局域网内加密配对后开始增量同步。" },
+    { "title": "导出", "desc": "项目可导出为 Excel、CSV 或 JSON。" },
+    { "title": "零账号零上传", "desc": "不注册账号、不上传数据，项目只留在你的设备和局域网里。" }
+  ],
+  "progress": [
+    { "done": true, "text": "项目表单与 YAML 编辑" },
+    { "done": true, "text": "任务卡片、状态切换与排序" },
+    { "done": true, "text": "导出 Excel / CSV / JSON" },
+    { "done": true, "text": "局域网加密配对与增量同步" },
+    { "done": false, "text": "公开发行包" },
+    { "done": false, "text": "界面截图与规范图标" }
+  ],
+  "shots": [],
+  "get": {
+    "kind": "none",
+    "title": "源码与构建",
+    "note": "源码在 GitHub 公开，安装包整理后开放下载。",
+    "items": [
+      { "name": "源码仓库", "meta": "github.com/VineTurtleStudio/VineFlow", "href": "https://github.com/VineTurtleStudio/VineFlow", "primary": true, "note": "Tauri 2 + React + Rust" }
+    ]
+  },
+  "related": ["vinereader", "vinehub"]
+}
