@@ -6,7 +6,7 @@
 - 主站：<https://grapeleafi.top>
 - 方案文档：`C:\VineTurtleStudio\Docs\Vine子站建设方案.md`
 
-> **当前状态（2026-12-21）**：已部署。仓库 `VineTurtleStudio/VineSite`（Pages 走 `main` 根目录，自定义域名 `vine.grapeleafi.top`，已开 Enforce HTTPS）；Cloudflare 记录 `vine` CNAME → `vineturtlestudio.github.io`（DNS only）；发行仓库 `VineTurtleStudio/vine-releases` 的 Release `vine-suite-2026-12` 已上传 VineChat 3 个、VineDeck 5 个安装包，对应页面下载已开放。VineReader、VineHub 的安装包尚未打包，仍显示「即将开放」。
+> **当前状态（2026-12-21）**：已部署。仓库 `VineTurtleStudio/VineSite`（Pages 走 `main` 根目录，自定义域名 `vine.grapeleafi.top`，已开 Enforce HTTPS）；Cloudflare 记录 `vine` CNAME → `vineturtlestudio.github.io`（DNS only）；发行仓库 `VineTurtleStudio/vine-releases` 的 Release `vine-suite-2026-12` 已上传 10 个资产：VineChat 3 个、VineDeck 5 个、VineSync 便携版、VineReader Windows 安装包，对应页面下载已开放。VineReader 的 Linux / macOS 条目仍显示「即将开放」（待对应平台出包）。主站 grapeleafi.top 四语首页作品区已加 Vine 子站入口。线上 axe-core（WCAG 2.1 A/AA + best-practice）深浅色共 26 次审计，0 违规。
 
 ## 目录
 
@@ -100,7 +100,10 @@ npm run og         # 重新生成 OG 分享图（改了项目名/副标题/图�
 1. 新建公开仓库 `VineTurtleStudio/VineSite`，本地 `main` 推送（首版 `5441b8e`，开放下载 `ff5fb84`）。
 2. 开启 Pages：Source = **Deploy from a branch**，`main` / `/(root)`；Custom domain `vine.grapeleafi.top`（来自根目录 `CNAME`）；证书批准后开启 **Enforce HTTPS**。
 3. Cloudflare：`CNAME vine → vineturtlestudio.github.io`，Proxy = **DNS only（灰云）**，TTL Auto。
-4. 新建公开仓库 `VineTurtleStudio/vine-releases`，Release `vine-suite-2026-12` 上传 8 个资产（VineChat 3 + VineDeck 5），并把 `vinechat.json`、`vinedeck.json` 对应条目改为 `"pending": false`。
+4. 新建公开仓库 `VineTurtleStudio/vine-releases`，Release `vine-suite-2026-12` 上传 8 个资产（VineChat 3 + VineDeck 5），并把 `vinechat.json`、`vinedeck.json` 对应条目改为 `"pending": false`（提交 `ff5fb84`）。
+5. 补传 `VineSync-portable-win64.zip`、`VineReader-Setup.exe`（Release 共 10 个资产），更新 `vinehub.json`、`vinereader.json`（提交 `85fda35`）。
+6. 主站 `VineTurtle/VineTurtle.github.io` 四语首页作品区加 Vine 子站横幅入口（提交 `b7e6476`）。
+7. 无障碍修复：浅色模式 `--ink-3` 由 `#6b7b70` 调深为 `#56665c`，满足 WCAG AA 正文对比度（提交 `cf1aea5`）。
 
 以下步骤为手动重走时的说明。
 
@@ -159,27 +162,37 @@ nslookup vine.grapeleafi.top
 | VineChat Android 测试版 | `Projects\VineChat\bin\` | `VineChat-Android.apk`（1.2 MB，Debug 签名） |
 | VineChat 服务端 | `Projects\VineChat\bin\` | `vinechat-server.exe`（13.7 MB） |
 | VineDeck 五平台 | `Projects\system-monitor\VineDeck\release\` | `VineDeck-v1.0.0-windows-amd64.zip`、`-windows-x86.zip`、`-windows-arm64.zip`、`-linux-amd64.zip`、`-linux-arm64.zip` |
-| VineHub · VineSync 便携版 | 待打包 | 暂定 `VineSync-portable-win64.zip`；实际文件名不同就改 `data/projects/vinehub.json` 里的 href |
-| VineReader 三平台安装包 | 待打包 | 暂定 `VineReader-Setup.exe`、`VineReader-linux-x86_64.AppImage`、`VineReader-macos-arm64.dmg`；打包后按实际文件名改 `data/projects/vinereader.json` |
+| VineHub · VineSync 便携版 | `Projects\local-tools\VineHub\apps\vineSync\dist-portable\vinesync-portable-v0.1.0.zip` | `VineSync-portable-win64.zip`（5.2 MB；上传时改名为资产名） |
+| VineReader Windows | `Projects\vine-reader\src-tauri\target\x86_64-pc-windows-msvc\release\bundle\nsis\VineReader_0.1.0_x64-setup.exe` | `VineReader-Setup.exe`（约 6 MB；`pnpm build:windows` 产出后改名上传） |
+| VineReader Linux / macOS | 待对应平台构建 | 暂定 `VineReader-linux-x86_64.AppImage`、`VineReader-macos-arm64.dmg`；出包后按实际文件名改 `data/projects/vinereader.json` 并去掉 `pending` |
 
 3. 在对应的 `data/projects/*.json` 里把该条的 `"pending": true` 改成 `false`（或删掉该字段）。
 4. `npm run build && npm run check` → `git commit` → `git push`。
 
 > 下载链接统一是 `https://github.com/VineTurtleStudio/vine-releases/releases/latest/download/<文件名>`；Release 未上传前页面显示「即将开放」，不会出现死链。
 
-### 6. 主站接入（阶段 4，等子站上线后再做）
+### 6. 主站接入（阶段 4，2026-12-21 已完成）
 
-在 `C:\VineTurtleStudio\VineTurtleStudio`（主站 grapeleafi.top）加一处指向 `https://vine.grapeleafi.top/` 的入口（导航 / 项目区横幅均可）。主站历史文章与 slug 一律不动；子站页脚和顶栏已经回链 `grapeleafi.top` 与 GitHub 组织。
+已在 `C:\VineTurtleStudio\VineTurtleStudio`（主站 grapeleafi.top）四语首页 `#page-works` 作品区 `p.work-note` 前加 `a.vine-banner` 横幅入口，指向 `https://vine.grapeleafi.top/`；新增四语 `home.vineBannerTitle/Desc/Go` 文案键与 `CSS/layout.css` 的 `.vine-banner` 亮/暗色及窄屏样式。主站历史文章与 slug 一律未动；子站页脚和顶栏保持回链 `grapeleafi.top` 与 GitHub 组织。提交 `b7e6476`，线上 `zh-CN / zh-TW / en / ja` 四语首页均已生效。
 
 ## 已知缺口（后续补素材时对照）
 
 | 项目 | 缺什么 |
 |---|---|
-| VineReader、VineHub | 安装包尚未打包上传（页面按钮仍为「即将开放」）；上传后按实际文件名改 `data/projects/vinereader.json`、`vinehub.json` 并去掉 `pending` |
+| VineReader Linux / macOS | 当前 Windows 机器无法出包，页面两条下载仍为「即将开放」；出包上传后改 `data/projects/vinereader.json` 去掉 `pending` |
+| VineHub 其余子工具 | 仅 VineSync 出了便携版；主面板 vine-hub 及 VinePulse / VinePress / VineCurator / VineSeal / VineFerry / VineCursor 未打包 |
 | VinePet、VinePlayer、VineFlow、VineToolbox、VineFolio、VineUninstaller | 缺界面截图与公开发行包；页面目前为「项目介绍页」形态，素材齐了升级为软件页 |
 | VineToolbox、VineSinitic | 仓库尚未公开，所以页面没有 GitHub 链接 |
 | VineDeck、VineHub | 没有界面截图（画廊已自动隐藏）；实机截 4–6 张后放 `assets/shots/<slug>/` 并在 JSON 补 `shots` |
 | 全部 | `assets/icons/` 仍是暂行图标，等品牌规范 v0.5 终稿导出一套后逐一覆盖 |
+
+## 无障碍审计
+
+- 工具：axe-core v4.10.2，经无头 Edge CDP 对线上 13 个页面 × 深/浅色共 26 次审计（标签 `wcag2a`、`wcag2aa`、`wcag21a`、`wcag21aa`、`best-practice`）。
+- 初测：深色 0 违规；浅色存在 `color-contrast`，均来自 `--ink-3`（`#6b7b70`）在米色系底上对比度 3.66–4.4。
+- 处理：`:root` 的 `--ink-3` 调深为 `#56665c`（暗色主题值不变），提交 `cf1aea5`。
+- 复测：26 次全部 0 违规。
+- 注意：改动涉及颜色/背景变量后，建议重跑一次同样审计（临时脚本思路：CDP `Emulation.setEmulatedMedia` 切 `prefers-color-scheme`，注入 `axe.min.js` 后 `axe.run`）。
 
 ## 开发注意
 
