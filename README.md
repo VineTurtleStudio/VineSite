@@ -2,9 +2,11 @@
 
 `vine.grapeleafi.top` 的源码：VineTurtle Studio 旗下 Vine 系列产品的介绍页与获取入口。纯静态站，零 npm 依赖，Node 脚本生成页面，托管在 GitHub Pages。
 
-- 线上地址：<https://vine.grapeleafi.top>
+- 线上地址：<https://vine.grapeleafi.top>（2026-12-21 上线）
 - 主站：<https://grapeleafi.top>
 - 方案文档：`C:\VineTurtleStudio\Docs\Vine子站建设方案.md`
+
+> **当前状态（2026-12-21）**：已部署。仓库 `VineTurtleStudio/VineSite`（Pages 走 `main` 根目录，自定义域名 `vine.grapeleafi.top`，已开 Enforce HTTPS）；Cloudflare 记录 `vine` CNAME → `vineturtlestudio.github.io`（DNS only）；发行仓库 `VineTurtleStudio/vine-releases` 的 Release `vine-suite-2026-12` 已上传 VineChat 3 个、VineDeck 5 个安装包，对应页面下载已开放。VineReader、VineHub 的安装包尚未打包，仍显示「即将开放」。
 
 ## 目录
 
@@ -89,9 +91,18 @@ npm run og         # 重新生成 OG 分享图（改了项目名/副标题/图�
 - 当前 `assets/icons/` 中除 `vinechat.png`、`vinescore.png` 外，均为按 v0.5 规范生成的**暂行图标**（512 源图存于 `Resources\品牌资产\_子站暂行图标\`）；规范终稿出来后直接覆盖同名文件。
 - `vinescore.png` 为现成 512 方图（无圆角透明），页面显示正常；如后续规范图标到位可直接替换。
 
-## 发布清单（阶段 3）
+## 发布清单（阶段 3，2026-12-21 已完成）
 
-以下步骤需要 GitHub 与 Cloudflare 账号操作，按顺序做一次即可。
+首次上线由 API 完成，下面留作操作记录与以后重走流程时对照。
+
+### 已执行记录
+
+1. 新建公开仓库 `VineTurtleStudio/VineSite`，本地 `main` 推送（首版 `5441b8e`，开放下载 `ff5fb84`）。
+2. 开启 Pages：Source = **Deploy from a branch**，`main` / `/(root)`；Custom domain `vine.grapeleafi.top`（来自根目录 `CNAME`）；证书批准后开启 **Enforce HTTPS**。
+3. Cloudflare：`CNAME vine → vineturtlestudio.github.io`，Proxy = **DNS only（灰云）**，TTL Auto。
+4. 新建公开仓库 `VineTurtleStudio/vine-releases`，Release `vine-suite-2026-12` 上传 8 个资产（VineChat 3 + VineDeck 5），并把 `vinechat.json`、`vinedeck.json` 对应条目改为 `"pending": false`。
+
+以下步骤为手动重走时的说明。
 
 ### 1. 建仓库并推送
 
@@ -164,10 +175,10 @@ nslookup vine.grapeleafi.top
 
 | 项目 | 缺什么 |
 |---|---|
-| VineDeck、VineHub | 没有界面截图（画廊已自动隐藏）；实机截 4–6 张后放 `assets/shots/<slug>/` 并在 JSON 补 `shots` |
+| VineReader、VineHub | 安装包尚未打包上传（页面按钮仍为「即将开放」）；上传后按实际文件名改 `data/projects/vinereader.json`、`vinehub.json` 并去掉 `pending` |
 | VinePet、VinePlayer、VineFlow、VineToolbox、VineFolio、VineUninstaller | 缺界面截图与公开发行包；页面目前为「项目介绍页」形态，素材齐了升级为软件页 |
 | VineToolbox、VineSinitic | 仓库尚未公开，所以页面没有 GitHub 链接 |
-| VineReader、VineHub、VineDeck | 各平台安装包/便携版尚未上传 Releases |
+| VineDeck、VineHub | 没有界面截图（画廊已自动隐藏）；实机截 4–6 张后放 `assets/shots/<slug>/` 并在 JSON 补 `shots` |
 | 全部 | `assets/icons/` 仍是暂行图标，等品牌规范 v0.5 终稿导出一套后逐一覆盖 |
 
 ## 开发注意
