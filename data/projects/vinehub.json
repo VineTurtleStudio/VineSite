@@ -37,10 +37,10 @@
   "get": {
     "kind": "downloads",
     "title": "获取 VineHub",
-    "note": "源码在 GitHub 公开，可按仓库说明一次构建整套 workspace。便携版与安装包整理后放到 GitHub Releases。",
+    "note": "源码在 GitHub 公开，可按仓库说明一次构建整套 workspace。Windows 便携版（VineSync）可在下方下载；其余工具的安装包整理后陆续放到 GitHub Releases。",
     "items": [
       { "name": "源码仓库", "meta": "github.com/VineTurtleStudio/VineHub", "href": "https://github.com/VineTurtleStudio/VineHub", "primary": true, "note": "含各子应用的构建说明" },
-      { "name": "VineSync 便携版", "meta": "vinesync-portable · Windows", "href": "https://github.com/VineTurtleStudio/vine-releases/releases/latest/download/VineSync-portable-win64.zip", "pending": true, "note": "发布后开放下载" }
+      { "name": "VineSync 便携版", "meta": "VineSync-portable-win64.zip · 约 5.2 MB · v0.1.0", "href": "https://github.com/VineTurtleStudio/vine-releases/releases/latest/download/VineSync-portable-win64.zip", "pending": false, "note": "Windows 10 / 11；解压后直接运行 vinesync.exe，数据存在程序目录，可放 U 盘" }
     ]
   },
   "requirements": [
@@ -50,6 +50,7 @@
     "打包：在对应应用目录执行 npm run tauri build。"
   ],
   "changelog": [
+    { "date": "2026-12-21", "text": "VineSync 便携版（v0.1.0，Windows）开放下载。" },
     { "date": "2026-12-18", "text": "显示名统一为 Vine 系列；VineCursor 完成改名并入 monorepo。" },
     { "date": "2026-12-18", "text": "VineSync 便携版整理完成。" }
   ],

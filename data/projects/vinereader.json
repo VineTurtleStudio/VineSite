@@ -42,12 +42,12 @@
   "get": {
     "kind": "downloads",
     "title": "获取 VineReader",
-    "note": "源码已公开；安装包整理完成后放到 GitHub Releases。也可以按仓库说明自行构建。",
+    "note": "源码以 MIT 许可公开；Windows 安装包可在下方下载，Linux / macOS 安装包待对应平台构建后开放。也可以按仓库说明自行构建。",
     "items": [
       { "name": "源码仓库", "meta": "github.com/VineTurtleStudio/VineReader", "href": "https://github.com/VineTurtleStudio/VineReader", "primary": true, "note": "MIT 许可；含完整构建说明与设计文档" },
-      { "name": "Windows 安装包", "meta": "NSIS 安装包（x64）", "href": "https://github.com/VineTurtleStudio/vine-releases/releases/latest/download/VineReader-Setup.exe", "pending": true, "note": "发布后开放下载" },
-      { "name": "Linux 安装包", "meta": "deb + AppImage", "href": "https://github.com/VineTurtleStudio/vine-releases/releases/latest/download/VineReader-linux-x86_64.AppImage", "pending": true, "note": "发布后开放下载" },
-      { "name": "macOS 安装包", "meta": "app + dmg（Apple Silicon）", "href": "https://github.com/VineTurtleStudio/vine-releases/releases/latest/download/VineReader-macos-arm64.dmg", "pending": true, "note": "发布后开放下载" }
+      { "name": "Windows 安装包", "meta": "VineReader-Setup.exe · 约 6 MB（x64）", "href": "https://github.com/VineTurtleStudio/vine-releases/releases/latest/download/VineReader-Setup.exe", "pending": false, "note": "NSIS 安装包，适用于 Windows 10 / 11（需 WebView2，系统通常已内置）" },
+      { "name": "Linux 安装包", "meta": "deb + AppImage · x86_64", "href": "https://github.com/VineTurtleStudio/vine-releases/releases/latest/download/VineReader-linux-x86_64.AppImage", "pending": true, "note": "待 Linux 构建环境出包后开放" },
+      { "name": "macOS 安装包", "meta": "app + dmg · Apple Silicon", "href": "https://github.com/VineTurtleStudio/vine-releases/releases/latest/download/VineReader-macos-arm64.dmg", "pending": true, "note": "待 macOS 构建环境出包后开放" }
     ]
   },
   "requirements": [
@@ -58,6 +58,7 @@
     "CBR 依赖系统 7-Zip；Kindle KFX、Adobe ADEPT 等商业 DRM 不在支持范围。"
   ],
   "changelog": [
+    { "date": "2026-12-21", "text": "Windows x64 安装包（0.1.0）上线，可在本页下载。" },
     { "date": "2026-12-19", "text": "持续迭代阅读体验、批注与导入流程。" },
     { "date": "2026-12", "text": "完成使用说明图册与多格式阅读支持。" }
   ],
