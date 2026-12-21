@@ -31,13 +31,13 @@
   "get": {
     "kind": "downloads",
     "title": "下载 VineDeck v1.0.0",
-    "note": "免安装压缩包，解压后运行其中的 VineDeck.exe（Linux 版直接运行可执行文件）。安装包整理上传到 GitHub Releases 后开放下载。",
+    "note": "免安装压缩包，解压后运行其中的 VineDeck.exe（Linux 版直接运行可执行文件）。下载托管在 GitHub Releases。",
     "items": [
-      { "name": "Windows x64", "meta": "VineDeck-v1.0.0-windows-amd64.zip · 4.9 MB", "href": "https://github.com/VineTurtleStudio/vine-releases/releases/latest/download/VineDeck-v1.0.0-windows-amd64.zip", "pending": true, "note": "适用于大多数 64 位 Windows 10 / 11" },
-      { "name": "Windows x86", "meta": "VineDeck-v1.0.0-windows-x86.zip · 4.5 MB", "href": "https://github.com/VineTurtleStudio/vine-releases/releases/latest/download/VineDeck-v1.0.0-windows-x86.zip", "pending": true, "note": "32 位 Windows" },
-      { "name": "Windows ARM64", "meta": "VineDeck-v1.0.0-windows-arm64.zip · 4.4 MB", "href": "https://github.com/VineTurtleStudio/vine-releases/releases/latest/download/VineDeck-v1.0.0-windows-arm64.zip", "pending": true, "note": "ARM 设备上的 Windows" },
-      { "name": "Linux amd64", "meta": "VineDeck-v1.0.0-linux-amd64.zip · 4.7 MB", "href": "https://github.com/VineTurtleStudio/vine-releases/releases/latest/download/VineDeck-v1.0.0-linux-amd64.zip", "pending": true, "note": "x86_64 Linux，面板与采集可用；桌面助手与动态壁纸仅 Windows" },
-      { "name": "Linux ARM64", "meta": "VineDeck-v1.0.0-linux-arm64.zip · 4.2 MB", "href": "https://github.com/VineTurtleStudio/vine-releases/releases/latest/download/VineDeck-v1.0.0-linux-arm64.zip", "pending": true, "note": "ARM64 Linux / 开发板" }
+      { "name": "Windows x64", "meta": "VineDeck-v1.0.0-windows-amd64.zip · 4.9 MB", "href": "https://github.com/VineTurtleStudio/vine-releases/releases/latest/download/VineDeck-v1.0.0-windows-amd64.zip", "pending": false, "note": "适用于大多数 64 位 Windows 10 / 11" },
+      { "name": "Windows x86", "meta": "VineDeck-v1.0.0-windows-x86.zip · 4.5 MB", "href": "https://github.com/VineTurtleStudio/vine-releases/releases/latest/download/VineDeck-v1.0.0-windows-x86.zip", "pending": false, "note": "32 位 Windows" },
+      { "name": "Windows ARM64", "meta": "VineDeck-v1.0.0-windows-arm64.zip · 4.4 MB", "href": "https://github.com/VineTurtleStudio/vine-releases/releases/latest/download/VineDeck-v1.0.0-windows-arm64.zip", "pending": false, "note": "ARM 设备上的 Windows" },
+      { "name": "Linux amd64", "meta": "VineDeck-v1.0.0-linux-amd64.zip · 4.7 MB", "href": "https://github.com/VineTurtleStudio/vine-releases/releases/latest/download/VineDeck-v1.0.0-linux-amd64.zip", "pending": false, "note": "x86_64 Linux，面板与采集可用；桌面助手与动态壁纸仅 Windows" },
+      { "name": "Linux ARM64", "meta": "VineDeck-v1.0.0-linux-arm64.zip · 4.2 MB", "href": "https://github.com/VineTurtleStudio/vine-releases/releases/latest/download/VineDeck-v1.0.0-linux-arm64.zip", "pending": false, "note": "ARM64 Linux / 开发板" }
     ]
   },
   "requirements": [
