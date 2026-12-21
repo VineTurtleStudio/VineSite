@@ -13,8 +13,13 @@
   <meta property="og:description" content="一个 exe，把本机、服务器、手机收进同一块面板。VineDeck 是自托管的设备状态总览台：CPU、内存、磁盘、网络、电量、温度、历史曲线、服务探测、告警与远程命令白名单都在一块面板里。一个 VineDeck">
   <meta property="og:url" content="https://vine.grapeleafi.top/projects/vinedeck/">
   <meta property="og:image" content="https://vine.grapeleafi.top/assets/og/vinedeck.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:alt" content="VineDeck — 自托管设备状态总览台">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="VineDeck — 自托管设备状态总览台 · Vine 系列">
+  <meta name="twitter:description" content="一个 exe，把本机、服务器、手机收进同一块面板。VineDeck 是自托管的设备状态总览台：CPU、内存、磁盘、网络、电量、温度、历史曲线、服务探测、告警与远程命令白名单都在一块面板里。一个 VineDeck">
   <meta name="theme-color" content="#12271C">
+  <meta name="color-scheme" content="light dark">
   <link rel="icon" type="image/svg+xml" href="/assets/brand/mark.svg">
   <link rel="stylesheet" href="/assets/css/site.css">
   
@@ -61,11 +66,26 @@
       <section class="section section-intro">
         <div class="wrap narrow">
           <p class="lead">VineDeck 是自托管的设备状态总览台：CPU、内存、磁盘、网络、电量、温度、历史曲线、服务探测、告警与远程命令白名单都在一块面板里。一个 VineDeck.exe 就是全部——双击即起面板，并自动拉起同 exe 的 Host 子进程负责本机采集、桌面助手和动态壁纸；拷到远程机器加 -agent 参数就是采集端。</p>
-          <dl class="meta-row"><div><dt>分类</dt><dd>协作 · 系统 · 文件工具</dd></div><div><dt>版本</dt><dd>1.0.0</dd></div><div><dt>最近更新</dt><dd>2026-12-14</dd></div><div><dt>技术栈</dt><dd>Go · 单文件 exe · 内置 Web 面板 · 插件系统</dd></div></dl>
+          <dl class="meta-row"><div><dt>分类</dt><dd>协作 · 系统 · 文件工具</dd></div><div><dt>版本</dt><dd>1.0.0</dd></div><div><dt>最近更新</dt><dd>2026-12-21</dd></div><div><dt>技术栈</dt><dd>Go · 单文件 exe · 内置 Web 面板 · 插件系统</dd></div></dl>
         </div>
       </section>
 
-<section class="section" id="features">
+<section class="section" id="shots">
+        <div class="wrap">
+          <h2 class="section-title">界面预览</h2>
+          <p class="section-note">截图取自 Windows 实机运行中的 VineDeck 面板，主机名与内网地址已隐去。</p>
+          <div class="gallery">
+            <figure class="shot">
+              <button class="shot-btn" type="button" data-index="0" aria-label="放大查看：VineDeck 面板总览：设备联机状态、CPU 与内存仪表、网络速率、CPU 趋势图与服务探测">
+                <img src="/assets/shots/vinedeck/overview.webp" alt="VineDeck 面板总览：设备联机状态、CPU 与内存仪表、网络速率、CPU 趋势图与服务探测" loading="lazy">
+              </button>
+              <figcaption>总览：设备联机状态、资源仪表、网络速率与服务探测</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="features">
         <div class="wrap">
           <h2 class="section-title">核心功能</h2>
           <div class="feature-grid">
@@ -196,6 +216,10 @@
           <h2 class="section-title">版本与近期更新</h2>
           <ol class="timeline">
             <li>
+              <time>2026-12-21</time>
+              <p>补充实机界面截图。</p>
+            </li>
+            <li>
               <time>2026-12-14</time>
               <p>v1.0.0 发布，Windows x64 / x86 / ARM64 与 Linux amd64 / ARM64 五个平台构建就绪。</p>
             </li>
@@ -245,7 +269,7 @@
         </div>
       </section>
     </div>
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"VineDeck","description":"一个 exe，把本机、服务器、手机收进同一块面板","url":"https://vine.grapeleafi.top/projects/vinedeck/","image":"https://vine.grapeleafi.top/assets/icons/vinedeck.png","operatingSystem":"Windows x64 / x86 / ARM64, Linux amd64 / ARM64","applicationCategory":"UtilitiesApplication","inLanguage":"zh-CN","softwareVersion":"1.0.0"}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"VineDeck","description":"一个 exe，把本机、服务器、手机收进同一块面板","url":"https://vine.grapeleafi.top/projects/vinedeck/","image":"https://vine.grapeleafi.top/assets/icons/vinedeck.png","operatingSystem":"Windows x64 / x86 / ARM64, Linux amd64 / ARM64","applicationCategory":"UtilitiesApplication","inLanguage":"zh-CN","publisher":{"@type":"Organization","name":"VineTurtle Studio","url":"https://github.com/VineTurtleStudio"},"softwareVersion":"1.0.0","dateModified":"2026-12-21","screenshot":"https://vine.grapeleafi.top/assets/shots/vinedeck/overview.webp","downloadUrl":"https://github.com/VineTurtleStudio/vine-releases/releases/latest/download/VineDeck-v1.0.0-windows-amd64.zip","offers":{"@type":"Offer","price":"0","priceCurrency":"CNY"}}</script>
   </main>
   <footer class="site-footer">
     <div class="wrap footer-inner">

@@ -9,7 +9,7 @@
   "status": "stable",
   "statusLabel": "v1.0.0 正式版",
   "version": "1.0.0",
-  "updated": "2026-12-14",
+  "updated": "2026-12-21",
   "platforms": ["Windows x64 / x86 / ARM64", "Linux amd64 / ARM64"],
   "stack": ["Go", "单文件 exe", "内置 Web 面板", "插件系统"],
   "icon": "/assets/icons/vinedeck.png",
@@ -26,8 +26,14 @@
     { "title": "旧版迁移", "desc": "原 DeviceDeck 的 data 目录直接拷入即可保留令牌、设备列表与告警配置。" }
   ],
   "shotsTitle": "",
-  "shotsNote": "",
-  "shots": [],
+  "shotsNote": "截图取自 Windows 实机运行中的 VineDeck 面板，主机名与内网地址已隐去。",
+  "shots": [
+    {
+      "src": "/assets/shots/vinedeck/overview.webp",
+      "alt": "VineDeck 面板总览：设备联机状态、CPU 与内存仪表、网络速率、CPU 趋势图与服务探测",
+      "caption": "总览：设备联机状态、资源仪表、网络速率与服务探测"
+    }
+  ],
   "get": {
     "kind": "downloads",
     "title": "下载 VineDeck v1.0.0",
@@ -48,6 +54,7 @@
     "远程采集端：把同一个可执行文件拷到目标机器，加 -agent 参数运行。"
   ],
   "changelog": [
+    { "date": "2026-12-21", "text": "补充实机界面截图。" },
     { "date": "2026-12-14", "text": "v1.0.0 发布，Windows x64 / x86 / ARM64 与 Linux amd64 / ARM64 五个平台构建就绪。" },
     { "date": "2026-12-14", "text": "由 DeviceDeck v0.5.0 重命名并改为免安装单文件；新增桌面助手、动态壁纸与插件管理。" }
   ],

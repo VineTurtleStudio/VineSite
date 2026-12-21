@@ -13,8 +13,13 @@
   <meta property="og:description" content="把一堆文件类工具收进一个主面板，每个工具也能单独跑。VineHub 是一个 monorepo：一个统一主面板 vine-hub，加一组各自独立可运行的桌面文件工具。插件化只是给每个工具增加「被宿主编排」的能力——">
   <meta property="og:url" content="https://vine.grapeleafi.top/projects/vinehub/">
   <meta property="og:image" content="https://vine.grapeleafi.top/assets/og/vinehub.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:alt" content="VineHub — 藤巢 · 文件工具主面板">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="VineHub — 藤巢 · 文件工具主面板 · Vine 系列">
+  <meta name="twitter:description" content="把一堆文件类工具收进一个主面板，每个工具也能单独跑。VineHub 是一个 monorepo：一个统一主面板 vine-hub，加一组各自独立可运行的桌面文件工具。插件化只是给每个工具增加「被宿主编排」的能力——">
   <meta name="theme-color" content="#12271C">
+  <meta name="color-scheme" content="light dark">
   <link rel="icon" type="image/svg+xml" href="/assets/brand/mark.svg">
   <link rel="stylesheet" href="/assets/css/site.css">
   
@@ -62,11 +67,26 @@
       <section class="section section-intro">
         <div class="wrap narrow">
           <p class="lead">VineHub 是一个 monorepo：一个统一主面板 vine-hub，加一组各自独立可运行的桌面文件工具。插件化只是给每个工具增加「被宿主编排」的能力——hub 不存在时，每个工具照常双击运行。</p>
-          <dl class="meta-row"><div><dt>分类</dt><dd>协作 · 系统 · 文件工具</dd></div><div><dt>版本</dt><dd>开发版</dd></div><div><dt>最近更新</dt><dd>2026-12-18</dd></div><div><dt>技术栈</dt><dd>Tauri 2 · React 19 · Rust · Cargo workspace</dd></div></dl>
+          <dl class="meta-row"><div><dt>分类</dt><dd>协作 · 系统 · 文件工具</dd></div><div><dt>版本</dt><dd>开发版</dd></div><div><dt>最近更新</dt><dd>2026-12-21</dd></div><div><dt>技术栈</dt><dd>Tauri 2 · React 19 · Rust · Cargo workspace</dd></div></dl>
         </div>
       </section>
 
-<section class="section" id="features">
+<section class="section" id="shots">
+        <div class="wrap">
+          <h2 class="section-title">界面预览</h2>
+          <p class="section-note">截图取自 Windows 实机运行中的 VineHub 主面板，个人目录路径已隐去。</p>
+          <div class="gallery">
+            <figure class="shot">
+              <button class="shot-btn" type="button" data-index="0" aria-label="放大查看：VineHub 主面板设置页：左侧插件列表，右侧插件总览显示六个子工具均可用">
+                <img src="/assets/shots/vinehub/settings.webp" alt="VineHub 主面板设置页：左侧插件列表，右侧插件总览显示六个子工具均可用" loading="lazy">
+              </button>
+              <figcaption>主面板：插件目录与六个子工具的可用状态</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="features">
         <div class="wrap">
           <h2 class="section-title">核心功能</h2>
           <div class="feature-grid">
@@ -226,6 +246,10 @@
           <ol class="timeline">
             <li>
               <time>2026-12-21</time>
+              <p>补充主面板实机截图。</p>
+            </li>
+            <li>
+              <time>2026-12-21</time>
               <p>VineSync 便携版（v0.1.0，Windows）开放下载。</p>
             </li>
             <li>
@@ -293,7 +317,7 @@
         </div>
       </section>
     </div>
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"VineHub","description":"把一堆文件类工具收进一个主面板，每个工具也能单独跑","url":"https://vine.grapeleafi.top/projects/vinehub/","image":"https://vine.grapeleafi.top/assets/icons/vinehub.png","operatingSystem":"Windows, macOS, Linux","applicationCategory":"UtilitiesApplication","inLanguage":"zh-CN","sameAs":["https://github.com/VineTurtleStudio/VineHub"]}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"VineHub","description":"把一堆文件类工具收进一个主面板，每个工具也能单独跑","url":"https://vine.grapeleafi.top/projects/vinehub/","image":"https://vine.grapeleafi.top/assets/icons/vinehub.png","operatingSystem":"Windows, macOS, Linux","applicationCategory":"UtilitiesApplication","inLanguage":"zh-CN","publisher":{"@type":"Organization","name":"VineTurtle Studio","url":"https://github.com/VineTurtleStudio"},"dateModified":"2026-12-21","sameAs":["https://github.com/VineTurtleStudio/VineHub"],"screenshot":"https://vine.grapeleafi.top/assets/shots/vinehub/settings.webp","downloadUrl":"https://github.com/VineTurtleStudio/vine-releases/releases/latest/download/VineSync-portable-win64.zip","offers":{"@type":"Offer","price":"0","priceCurrency":"CNY"}}</script>
   </main>
   <footer class="site-footer">
     <div class="wrap footer-inner">

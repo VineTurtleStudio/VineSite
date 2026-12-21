@@ -9,7 +9,7 @@
   "status": "beta",
   "statusLabel": "开发版 · 开源",
   "version": "dev",
-  "updated": "2026-12-18",
+  "updated": "2026-12-21",
   "platforms": ["Windows", "macOS", "Linux"],
   "stack": ["Tauri 2", "React 19", "Rust", "Cargo workspace"],
   "icon": "/assets/icons/vinehub.png",
@@ -32,8 +32,14 @@
     { "name": "VineCursor", "role": "光标 / 指针编辑", "desc": "光标与鼠标指针编辑工具", "form": "Tauri 2", "state": "开发中" }
   ],
   "shotsTitle": "",
-  "shotsNote": "",
-  "shots": [],
+  "shotsNote": "截图取自 Windows 实机运行中的 VineHub 主面板，个人目录路径已隐去。",
+  "shots": [
+    {
+      "src": "/assets/shots/vinehub/settings.webp",
+      "alt": "VineHub 主面板设置页：左侧插件列表，右侧插件总览显示六个子工具均可用",
+      "caption": "主面板：插件目录与六个子工具的可用状态"
+    }
+  ],
   "get": {
     "kind": "downloads",
     "title": "获取 VineHub",
@@ -50,6 +56,7 @@
     "打包：在对应应用目录执行 npm run tauri build。"
   ],
   "changelog": [
+    { "date": "2026-12-21", "text": "补充主面板实机截图。" },
     { "date": "2026-12-21", "text": "VineSync 便携版（v0.1.0，Windows）开放下载。" },
     { "date": "2026-12-18", "text": "显示名统一为 Vine 系列；VineCursor 完成改名并入 monorepo。" },
     { "date": "2026-12-18", "text": "VineSync 便携版整理完成。" }

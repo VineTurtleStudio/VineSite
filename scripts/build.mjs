@@ -81,7 +81,7 @@ function renderFooter() {
   </footer>`;
 }
 
-function renderLayout({ title, description, canonical, ogType = 'website', ogImage, bodyClass = '', content, extraHead = '' }) {
+function renderLayout({ title, description, canonical, ogType = 'website', ogImage, ogAlt, bodyClass = '', content, extraHead = '' }) {
   return fill(tpl.layout, {
     title: esc(title),
     description: esc(description),
@@ -89,6 +89,7 @@ function renderLayout({ title, description, canonical, ogType = 'website', ogIma
     ogType,
     siteName: esc(cfg.name),
     ogImage: esc(ogImage),
+    ogAlt: esc(ogAlt || title),
     themeColor: '#12271C',
     bodyClass,
     extraHead,
@@ -471,11 +472,21 @@ function buildJsonLd(p) {
     operatingSystem: (p.platforms || []).join(', '),
     applicationCategory: p.family === 'creative' ? 'MultimediaApplication' : 'UtilitiesApplication',
     inLanguage: 'zh-CN',
+    publisher: { '@type': 'Organization', name: cfg.org.name, url: cfg.org.github },
   };
   if (p.version && !['dev', '开发版', '0.x'].includes(p.version)) data.softwareVersion = p.version;
   if (p.license) data.license = p.license;
+  if (p.updated) data.dateModified = p.updated;
   const sameAs = [p.repo, p.homepage].filter(Boolean);
   if (sameAs.length) data.sameAs = sameAs;
+  if (Array.isArray(p.shots) && p.shots.length) data.screenshot = cfg.url + p.shots[0].src;
+  const dl = (p.get?.items || []).find((it) => it && !it.pending && /\/releases\//.test(it.href || ''));
+  if (dl) {
+    data.downloadUrl = dl.href;
+    data.offers = { '@type': 'Offer', price: '0', priceCurrency: 'CNY' };
+  } else if (p.repo) {
+    data.offers = { '@type': 'Offer', price: '0', priceCurrency: 'CNY' };
+  }
   return `<script type="application/ld+json">${JSON.stringify(data)}</script>`;
 }
 
@@ -518,6 +529,7 @@ function renderDetail(p) {
     canonical: `${cfg.url}/projects/${p.slug}/`,
     ogType: 'website',
     ogImage: `${cfg.url}/assets/og/${p.slug}.png`,
+    ogAlt: `${p.name} — ${p.subtitle}`,
     bodyClass: `page-detail family-${p.family}`,
     content,
   });
