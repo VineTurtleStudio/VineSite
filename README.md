@@ -6,7 +6,7 @@
 - 主站：<https://grapeleafi.top>
 - 方案文档：`C:\VineTurtleStudio\Docs\Vine子站建设方案.md`
 
-> **当前状态（2026-12-21）**：已部署。仓库 `VineTurtleStudio/VineSite`（Pages 走 `main` 根目录，自定义域名 `vine.grapeleafi.top`，已开 Enforce HTTPS）；Cloudflare 记录 `vine` CNAME → `vineturtlestudio.github.io`（DNS only）；发行仓库 `VineTurtleStudio/vine-releases` 的 Release `vine-suite-2026-12` 已上传 10 个资产：VineChat 3 个、VineDeck 5 个、VineSync 便携版、VineReader Windows 安装包，对应页面下载已开放。VineReader 的 Linux / macOS 条目仍显示「即将开放」（待对应平台出包）。主站 grapeleafi.top 四语首页作品区已加 Vine 子站入口。线上 axe-core（WCAG 2.1 A/AA + best-practice）深浅色共 26 次审计，0 违规。
+> **当前状态（2026-12-21）**：已部署。仓库 `VineTurtleStudio/VineSite`（Pages 走 `main` 根目录，自定义域名 `vine.grapeleafi.top`，已开 Enforce HTTPS）；Cloudflare 记录 `vine` CNAME → `vineturtlestudio.github.io`（DNS only）；发行仓库 `VineTurtleStudio/vine-releases` 的 Release `vine-suite-2026-12` 已上传 10 个资产：VineChat 3 个、VineDeck 5 个、VineSync 便携版、VineReader Windows 安装包，对应页面下载已开放。VineReader 的 Linux / macOS 条目仍显示「即将开放」（待对应平台出包）。主站 grapeleafi.top 四语首页作品区已加 Vine 子站入口。线上 axe-core（WCAG 2.1 A/AA + best-practice）深浅色共 26 次审计，0 违规。VineDeck、VineHub 已补实机截图（个人路径与内网地址已隐去）。
 
 ## 目录
 
@@ -104,6 +104,7 @@ npm run og         # 重新生成 OG 分享图（改了项目名/副标题/图�
 5. 补传 `VineSync-portable-win64.zip`、`VineReader-Setup.exe`（Release 共 10 个资产），更新 `vinehub.json`、`vinereader.json`（提交 `85fda35`）。
 6. 主站 `VineTurtle/VineTurtle.github.io` 四语首页作品区加 Vine 子站横幅入口（提交 `b7e6476`）。
 7. 无障碍修复：浅色模式 `--ink-3` 由 `#6b7b70` 调深为 `#56665c`，满足 WCAG AA 正文对比度（提交 `cf1aea5`）。
+8. 补 VineDeck、VineHub 各 1 张实机截图（主机名、内网地址、个人路径已隐去）；`layout.html` 增加 `color-scheme`、`og:image:type/alt`、Twitter 标题描述；JSON-LD 增加 `publisher`、`dateModified`、`screenshot`、`downloadUrl` 与免费 `offers`（提交 `3e5bc90`）。
 
 以下步骤为手动重走时的说明。
 
@@ -183,7 +184,8 @@ nslookup vine.grapeleafi.top
 | VineHub 其余子工具 | 仅 VineSync 出了便携版；主面板 vine-hub 及 VinePulse / VinePress / VineCurator / VineSeal / VineFerry / VineCursor 未打包 |
 | VinePet、VinePlayer、VineFlow、VineToolbox、VineFolio、VineUninstaller | 缺界面截图与公开发行包；页面目前为「项目介绍页」形态，素材齐了升级为软件页 |
 | VineToolbox、VineSinitic | 仓库尚未公开，所以页面没有 GitHub 链接 |
-| VineDeck、VineHub | 没有界面截图（画廊已自动隐藏）；实机截 4–6 张后放 `assets/shots/<slug>/` 并在 JSON 补 `shots` |
+| VineDeck、VineHub | 各有 1 张实机主界面截图（`assets/shots/vinedeck/overview.webp`、`assets/shots/vinehub/settings.webp`）；需要更丰富画廊时再补其余页签或子工具界面 |
+| 第二梯队项目 | VinePet、VinePlayer、VineFlow、VineToolbox、VineFolio、VineUninstaller 暂无界面截图，页面保持项目介绍页形态 |
 | 全部 | `assets/icons/` 仍是暂行图标，等品牌规范 v0.5 终稿导出一套后逐一覆盖 |
 
 ## 无障碍审计
