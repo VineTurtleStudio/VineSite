@@ -52,7 +52,7 @@
             <div class="detail-head">
               <div class="detail-title-row">
                 <h1>VineReader</h1>
-                <span class="status status-preview">0.1.0 · 开源开发版</span>
+                <span class="status status-preview">0.1.0 · 首个公开版</span>
               </div>
               <p class="detail-sub">本地电子书与漫画阅读器</p>
               <p class="detail-tagline">书库、阅读、批注都留在本机，打开就能读</p>
@@ -67,39 +67,63 @@
 
       <section class="section section-intro">
         <div class="wrap narrow">
-          <p class="lead">VineReader 把本地书库、多格式阅读和批注收在一个应用里。书库、阅读进度、书签、高亮和笔记保存在本机数据库，原始电子书文件不会被修改；代码以 MIT 许可开源。</p>
-          <dl class="meta-row"><div><dt>分类</dt><dd>阅读 · 文档 · 计划</dd></div><div><dt>版本</dt><dd>0.1.0</dd></div><div><dt>最近更新</dt><dd>2026-12-19</dd></div><div><dt>技术栈</dt><dd>Tauri 2 · Rust · React · TypeScript · SQLite</dd></div><div><dt>许可</dt><dd>MIT</dd></div></dl>
+          <p class="lead">VineReader 把本地书库、多格式阅读和批注收在一个应用里。书库、阅读进度、书签、高亮和笔记保存在本机数据库，原始电子书文件不会被修改；代码以 MIT 许可开源，v0.1.0 已发布 Windows 安装包。</p>
+          <dl class="meta-row"><div><dt>分类</dt><dd>阅读 · 文档 · 计划</dd></div><div><dt>版本</dt><dd>0.1.0</dd></div><div><dt>最近更新</dt><dd>2026-12-23</dd></div><div><dt>技术栈</dt><dd>Tauri 2 · Rust · React · TypeScript · SQLite</dd></div><div><dt>许可</dt><dd>MIT</dd></div></dl>
         </div>
       </section>
 
 <section class="section" id="shots">
         <div class="wrap">
-          <h2 class="section-title">使用说明图册</h2>
-          <p class="section-note">随应用分发的固定版式使用说明图册插画页。</p>
+          <h2 class="section-title">界面预览与说明图册</h2>
+          <p class="section-note">前四张为 Windows 实机运行的 VineReader 0.1.0 界面截图，示例书库为 Project Gutenberg 公版书与随应用分发的使用说明；后四张为内置说明图册的插画页。</p>
           <div class="gallery">
             <figure class="shot">
-              <button class="shot-btn" type="button" data-index="0" aria-label="放大查看：VineReader 使用说明封面">
+              <button class="shot-btn" type="button" data-index="0" aria-label="放大查看：VineReader 书架界面（浅色）：封面墙、搜索框、类型与状态筛选、排序与备份入口">
+                <img src="/assets/shots/vinereader/shelf-light.webp" alt="VineReader 书架界面（浅色）：封面墙、搜索框、类型与状态筛选、排序与备份入口" loading="lazy">
+              </button>
+              <figcaption>书架：封面墙、搜索、筛选与排序（浅色）</figcaption>
+            </figure>
+            <figure class="shot">
+              <button class="shot-btn" type="button" data-index="1" aria-label="放大查看：VineReader 书架界面（深色）">
+                <img src="/assets/shots/vinereader/shelf-dark.webp" alt="VineReader 书架界面（深色）" loading="lazy">
+              </button>
+              <figcaption>书架：深色主题</figcaption>
+            </figure>
+            <figure class="shot">
+              <button class="shot-btn" type="button" data-index="2" aria-label="放大查看：VineReader 阅读器界面：打开内置使用说明图册，顶部为进度条、批注与书籍信息，底部为翻页、字号行距、显示方式、搜索与目录">
+                <img src="/assets/shots/vinereader/reader-manual.webp" alt="VineReader 阅读器界面：打开内置使用说明图册，顶部为进度条、批注与书籍信息，底部为翻页、字号行距、显示方式、搜索与目录" loading="lazy">
+              </button>
+              <figcaption>阅读器：内置使用说明图册、进度条与阅读工具栏</figcaption>
+            </figure>
+            <figure class="shot">
+              <button class="shot-btn" type="button" data-index="3" aria-label="放大查看：VineReader 设置界面：阅读排版页的字号、行距与字体选项">
+                <img src="/assets/shots/vinereader/settings-typography.webp" alt="VineReader 设置界面：阅读排版页的字号、行距与字体选项" loading="lazy">
+              </button>
+              <figcaption>设置：主题与联网、阅读排版、文件关联、导入来源与诊断记录</figcaption>
+            </figure>
+            <figure class="shot">
+              <button class="shot-btn" type="button" data-index="4" aria-label="放大查看：VineReader 使用说明封面">
                 <img src="/assets/shots/vinereader/manual-01-cover.webp" alt="VineReader 使用说明封面" loading="lazy">
               </button>
-              <figcaption>使用说明 · 封面</figcaption>
+              <figcaption>使用说明图册 · 封面</figcaption>
             </figure>
             <figure class="shot">
-              <button class="shot-btn" type="button" data-index="1" aria-label="放大查看：VineReader 使用说明插画：窗边读书">
+              <button class="shot-btn" type="button" data-index="5" aria-label="放大查看：VineReader 使用说明插画：窗边读书">
                 <img src="/assets/shots/vinereader/manual-02-welcome.webp" alt="VineReader 使用说明插画：窗边读书" loading="lazy">
               </button>
-              <figcaption>使用说明 · 欢迎</figcaption>
+              <figcaption>使用说明图册 · 欢迎</figcaption>
             </figure>
             <figure class="shot">
-              <button class="shot-btn" type="button" data-index="2" aria-label="放大查看：VineReader 使用说明插画：一起阅读">
+              <button class="shot-btn" type="button" data-index="6" aria-label="放大查看：VineReader 使用说明插画：一起阅读">
                 <img src="/assets/shots/vinereader/manual-03-reading.webp" alt="VineReader 使用说明插画：一起阅读" loading="lazy">
               </button>
-              <figcaption>使用说明 · 一起阅读</figcaption>
+              <figcaption>使用说明图册 · 一起阅读</figcaption>
             </figure>
             <figure class="shot">
-              <button class="shot-btn" type="button" data-index="3" aria-label="放大查看：VineReader 使用说明插画：葡萄架下做笔记">
+              <button class="shot-btn" type="button" data-index="7" aria-label="放大查看：VineReader 使用说明插画：葡萄架下做笔记">
                 <img src="/assets/shots/vinereader/manual-04-notes.webp" alt="VineReader 使用说明插画：葡萄架下做笔记" loading="lazy">
               </button>
-              <figcaption>使用说明 · 批注与笔记</figcaption>
+              <figcaption>使用说明图册 · 批注与笔记</figcaption>
             </figure>
           </div>
         </div>
@@ -113,7 +137,7 @@
               <span class="feature-no">01</span>
               <div>
                 <h3>本地书库</h3>
-                <p>导入文件夹或单个文件，支持拖放入库、封面墙、搜索、筛选与排序；文件移动或改名后按内容指纹重新关联，不丢进度、封面与批注。</p>
+                <p>导入文件夹或单个文件，支持拖放入库、封面墙、搜索、筛选与排序；文件移动或改名后按内容指纹重新关联，不丢进度、封面与批注；源文件失效的条目会置灰标注。</p>
               </div>
             </article>
             <article class="feature">
@@ -127,7 +151,7 @@
               <span class="feature-no">03</span>
               <div>
                 <h3>阅读体验</h3>
-                <p>字号、行距、字体与主题可调，内置护眼 / 深色 / 高对比主题；沉浸模式、键盘翻页、章节目录跳转、书内搜索，重开自动恢复进度。</p>
+                <p>字号、行距、字体与主题可调，内置浅色 / 护眼 / 深色 / 高对比主题；单栏、双栏与连续滚动，沉浸模式、全屏、键盘翻页、章节目录跳转、书内搜索，重开自动恢复进度。</p>
               </div>
             </article>
             <article class="feature">
@@ -165,6 +189,13 @@
                 <p>书库条目、批注和导入来源可导出 JSON 备份并合并恢复；首次启动可选是否接管常见电子书后缀，默认不改系统关联。</p>
               </div>
             </article>
+            <article class="feature">
+              <span class="feature-no">09</span>
+              <div>
+                <h3>内置说明与诊断</h3>
+                <p>随应用附带《VineReader 使用说明》图册；打不开的文件可在设置页查看失败记录并一键导出诊断信息，方便反馈问题。</p>
+              </div>
+            </article>
           </div>
         </div>
       </section>
@@ -182,8 +213,8 @@
 
       <section class="section" id="get">
         <div class="wrap">
-          <h2 class="section-title">获取 VineReader</h2>
-          <p class="section-note">源码以 MIT 许可公开；Windows 安装包可在下方下载，Linux / macOS 安装包待对应平台构建后开放。也可以按仓库说明自行构建。</p>
+          <h2 class="section-title">下载 VineReader 0.1.0</h2>
+          <p class="section-note">源码以 MIT 许可公开。v0.1.0 是首个公开版本：Windows 安装包在下方下载（下载托管在 GitHub Releases，安装包校验值见「最新发行」一节）；Linux / macOS 安装包待对应平台构建后开放，也可以按仓库说明自行构建。</p>
           <ul class="dl-list">
           <li class="dl-row dl-picked">
             <div class="dl-main">
@@ -196,8 +227,8 @@
           <li class="dl-row">
             <div class="dl-main">
               <p class="dl-name">Windows 安装包</p>
-              <p class="dl-meta">VineReader-Setup.exe · 约 6 MB（x64）</p>
-              <p class="dl-note">NSIS 安装包，适用于 Windows 10 / 11（需 WebView2，系统通常已内置）</p>
+              <p class="dl-meta">VineReader-Setup.exe · 6.37 MB（x64）</p>
+              <p class="dl-note">NSIS 安装包，适用于 Windows 10 / 11（需 WebView2，系统通常已内置）；未做代码签名，SmartScreen 提示时选「更多信息 → 仍要运行」</p>
             </div>
             <a class="btn btn-light" href="https://github.com/VineTurtleStudio/vine-releases/releases/latest/download/VineReader-Setup.exe" target="_blank" rel="noopener noreferrer">下载</a>
           </li>
@@ -221,15 +252,42 @@
         </div>
       </section>
 
+      <section class="section" id="release">
+        <div class="wrap narrow">
+          <h2 class="section-title">最新发行 <span class="title-count">v0.1.0</span></h2>
+          <p class="section-note">首个公开版本，源码标签与 Windows 安装包同步发布。</p>
+          <div class="release-box">
+          <p class="release-meta">tag v0.1.0 · 发布于 2026-12-23 · 仓库 VineTurtleStudio/VineReader</p>
+          <ul class="plain-list release-notes">
+            <li>首个公开版本：Windows x64 安装包（NSIS，6.37 MB），对应源码标签 v0.1.0。</li>
+            <li>本地书库：文件夹与单文件导入、拖放入库、封面墙、搜索与筛选排序；文件改名或移动后按内容指纹重新关联，失效条目置灰标注。</li>
+            <li>支持 EPUB、MOBI / PRC / PDB、AZW / AZW3、FB2、TXT、Markdown、HTML、RTF、DOCX、ODT、PDF，以及 CBZ / ZIP、CBR / RAR、CBT / TAR、CB7 / 7z 与散图文件夹。</li>
+            <li>书签、高亮、笔记与阅读进度保存在本地 SQLite；书库、批注与导入来源可导出 JSON 备份并合并恢复。</li>
+            <li>内置《VineReader 使用说明》图册，设置页可查看打开失败记录并导出诊断信息。</li>
+          </ul>
+          <dl class="release-asset">
+            <div><dt>安装包</dt><dd>VineReader-Setup.exe</dd></div>
+            <div><dt>大小</dt><dd>6,370,962 字节（约 6.1 MB）</dd></div>
+            <div><dt>SHA-256</dt><dd class="release-hash">6d43b6debf56e019b81466d7aaa1b507ef221461f437b6692a0c7548f576991c</dd></div>
+          </dl>
+          <div class="cta-row">
+            <a class="btn btn-light" href="https://github.com/VineTurtleStudio/VineReader/releases/tag/v0.1.0" target="_blank" rel="noopener noreferrer">查看 GitHub Release <span aria-hidden="true">↗</span></a>
+            <a class="btn btn-primary" href="https://github.com/VineTurtleStudio/vine-releases/releases/latest/download/VineReader-Setup.exe" target="_blank" rel="noopener noreferrer">下载 Windows 安装包 <span aria-hidden="true">→</span></a>
+          </div>
+          </div>
+        </div>
+      </section>
+
       <section class="section" id="requirements">
         <div class="wrap narrow">
           <h2 class="section-title">系统要求与说明</h2>
           <ul class="plain-list">
-            <li>运行环境：Windows 10 / 11（需 WebView2）、主流 Linux 桌面（需 WebKitGTK）、macOS 13+。</li>
+            <li>运行环境：Windows 10 / 11 x64（需 WebView2）；主流 Linux 桌面（需 WebKitGTK）与 macOS 13+ 的安装包尚未提供，可按仓库说明从源码构建。</li>
+            <li>Windows 安装包为 NSIS 安装程序，未做代码签名；首次运行如遇 SmartScreen 提示，选择「更多信息 → 仍要运行」。校验方式：certutil -hashfile VineReader-Setup.exe SHA256。</li>
             <li>源码构建：Rust ≥ 1.77、Node.js ≥ 18、pnpm ≥ 10。</li>
             <li>书库、阅读进度与批注保存在本机数据库；默认不启用遥测，不上传书库列表或阅读内容。</li>
             <li>联网元数据校对与在线导入均为主动操作，下载的封面与元数据只保存在本机缓存。</li>
-            <li>CBR 依赖系统 7-Zip；Kindle KFX、Adobe ADEPT 等商业 DRM 不在支持范围。</li>
+            <li>暂不提供自动更新；CBR 依赖系统 7-Zip；DjVu 未支持，Kindle KFX、Adobe ADEPT 等商业 DRM 不在支持范围。</li>
           </ul>
         </div>
       </section>
@@ -239,16 +297,20 @@
           <h2 class="section-title">版本与近期更新</h2>
           <ol class="timeline">
             <li>
-              <time>2026-12-21</time>
-              <p>Windows x64 安装包（0.1.0）上线，可在本页下载。</p>
+              <time>2026-12-23</time>
+              <p>v0.1.0 首个公开版本发布：GitHub Release 上线 Windows x64 安装包与 SHA-256 校验值，官网补充实机界面截图。</p>
             </li>
             <li>
               <time>2026-12-19</time>
-              <p>持续迭代阅读体验、批注与导入流程。</p>
+              <p>修复单栏分页稀疏残页；删除来源、书籍与批注改用应用内确认弹窗；内置《VineReader 使用说明》图册并入仓。</p>
             </li>
             <li>
-              <time>2026-12</time>
-              <p>完成使用说明图册与多格式阅读支持。</p>
+              <time>2026-12-18</time>
+              <p>新增 DOCX / ODT / RTF / Markdown / HTML 文档阅读、文件关联管理、首次启动引导、沉浸模式与护眼主题、WebDAV 与在线书库导入。</p>
+            </li>
+            <li>
+              <time>2026-12-17</time>
+              <p>完成书库扫描、多格式阅读、封面与元数据、批注、加密口令与备份恢复的首版闭环。</p>
             </li>
           </ol>
         </div>
@@ -292,7 +354,7 @@
         </div>
       </section>
     </div>
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"VineReader","description":"书库、阅读、批注都留在本机，打开就能读","url":"https://vine.grapeleafi.top/projects/vinereader/","image":"https://vine.grapeleafi.top/assets/icons/vinereader.png","operatingSystem":"Windows, Linux, macOS","applicationCategory":"UtilitiesApplication","inLanguage":"zh-CN","publisher":{"@type":"Organization","name":"VineTurtle Studio","url":"https://github.com/VineTurtleStudio"},"softwareVersion":"0.1.0","license":"MIT","dateModified":"2026-12-19","sameAs":["https://github.com/VineTurtleStudio/VineReader"],"screenshot":"https://vine.grapeleafi.top/assets/shots/vinereader/manual-01-cover.webp","downloadUrl":"https://github.com/VineTurtleStudio/vine-releases/releases/latest/download/VineReader-Setup.exe","offers":{"@type":"Offer","price":"0","priceCurrency":"CNY"}}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"VineReader","description":"书库、阅读、批注都留在本机，打开就能读","url":"https://vine.grapeleafi.top/projects/vinereader/","image":"https://vine.grapeleafi.top/assets/icons/vinereader.png","operatingSystem":"Windows, Linux, macOS","applicationCategory":"UtilitiesApplication","inLanguage":"zh-CN","publisher":{"@type":"Organization","name":"VineTurtle Studio","url":"https://github.com/VineTurtleStudio"},"softwareVersion":"0.1.0","license":"MIT","dateModified":"2026-12-23","releaseNotes":"https://github.com/VineTurtleStudio/VineReader/releases/tag/v0.1.0","sameAs":["https://github.com/VineTurtleStudio/VineReader"],"screenshot":"https://vine.grapeleafi.top/assets/shots/vinereader/shelf-light.webp","downloadUrl":"https://github.com/VineTurtleStudio/vine-releases/releases/latest/download/VineReader-Setup.exe","offers":{"@type":"Offer","price":"0","priceCurrency":"CNY"}}</script>
   </main>
   <footer class="site-footer">
     <div class="wrap footer-inner">

@@ -7,60 +7,89 @@
   "family": "reading",
   "type": "product",
   "status": "preview",
-  "statusLabel": "0.1.0 · 开源开发版",
+  "statusLabel": "0.1.0 · 首个公开版",
   "version": "0.1.0",
-  "updated": "2026-12-19",
+  "updated": "2026-12-23",
   "platforms": ["Windows", "Linux", "macOS"],
   "stack": ["Tauri 2", "Rust", "React", "TypeScript", "SQLite"],
   "icon": "/assets/icons/vinereader.png",
   "repo": "https://github.com/VineTurtleStudio/VineReader",
   "license": "MIT",
-  "summary": "VineReader 把本地书库、多格式阅读和批注收在一个应用里。书库、阅读进度、书签、高亮和笔记保存在本机数据库，原始电子书文件不会被修改；代码以 MIT 许可开源。",
+  "summary": "VineReader 把本地书库、多格式阅读和批注收在一个应用里。书库、阅读进度、书签、高亮和笔记保存在本机数据库，原始电子书文件不会被修改；代码以 MIT 许可开源，v0.1.0 已发布 Windows 安装包。",
   "highlights": [
-    { "title": "本地书库", "desc": "导入文件夹或单个文件，支持拖放入库、封面墙、搜索、筛选与排序；文件移动或改名后按内容指纹重新关联，不丢进度、封面与批注。" },
+    { "title": "本地书库", "desc": "导入文件夹或单个文件，支持拖放入库、封面墙、搜索、筛选与排序；文件移动或改名后按内容指纹重新关联，不丢进度、封面与批注；源文件失效的条目会置灰标注。" },
     { "title": "多格式阅读", "desc": "文字书分页排版；PDF 与图集可缩放；漫画支持单页 / 双页并排与阅读方向切换。" },
-    { "title": "阅读体验", "desc": "字号、行距、字体与主题可调，内置护眼 / 深色 / 高对比主题；沉浸模式、键盘翻页、章节目录跳转、书内搜索，重开自动恢复进度。" },
+    { "title": "阅读体验", "desc": "字号、行距、字体与主题可调，内置浅色 / 护眼 / 深色 / 高对比主题；单栏、双栏与连续滚动，沉浸模式、全屏、键盘翻页、章节目录跳转、书内搜索，重开自动恢复进度。" },
     { "title": "批注系统", "desc": "书签、高亮和笔记统一保存在本地书库数据库，批注面板里定位、查看、编辑和删除，默认不回写原文件。" },
     { "title": "元数据与封面", "desc": "读取内嵌信息与封面，可手动修改标题、作者和封面；可选联网查询 Open Library / Google Books，结果先缓存再由你确认回填。" },
     { "title": "在线导入", "desc": "搜索 Project Gutenberg 公版书，粘贴电子书直链或分享链接下载，或通过 WebDAV 浏览、导入与在线阅读。" },
     { "title": "加密内容", "desc": "支持用户自有口令的 PDF、加密 ZIP / CBZ 等压缩包；不破解商业或私有 DRM。" },
-    { "title": "备份与文件关联", "desc": "书库条目、批注和导入来源可导出 JSON 备份并合并恢复；首次启动可选是否接管常见电子书后缀，默认不改系统关联。" }
+    { "title": "备份与文件关联", "desc": "书库条目、批注和导入来源可导出 JSON 备份并合并恢复；首次启动可选是否接管常见电子书后缀，默认不改系统关联。" },
+    { "title": "内置说明与诊断", "desc": "随应用附带《VineReader 使用说明》图册；打不开的文件可在设置页查看失败记录并一键导出诊断信息，方便反馈问题。" }
   ],
   "formats": [
     { "label": "文字书", "value": "EPUB、MOBI / PRC / PDB、AZW / AZW3、FB2、TXT、Markdown、HTML、RTF、DOCX、ODT" },
     { "label": "文档与固定版式", "value": "PDF" },
     { "label": "漫画与图集", "value": "散图文件夹、CBZ / ZIP、CBR / RAR、CBT / TAR、CB7 / 7z（支持带口令压缩包）" }
   ],
-  "shotsTitle": "使用说明图册",
-  "shotsNote": "随应用分发的固定版式使用说明图册插画页。",
+  "shotsTitle": "界面预览与说明图册",
+  "shotsNote": "前四张为 Windows 实机运行的 VineReader 0.1.0 界面截图，示例书库为 Project Gutenberg 公版书与随应用分发的使用说明；后四张为内置说明图册的插画页。",
   "shots": [
-    { "src": "/assets/shots/vinereader/manual-01-cover.webp", "alt": "VineReader 使用说明封面", "caption": "使用说明 · 封面" },
-    { "src": "/assets/shots/vinereader/manual-02-welcome.webp", "alt": "VineReader 使用说明插画：窗边读书", "caption": "使用说明 · 欢迎" },
-    { "src": "/assets/shots/vinereader/manual-03-reading.webp", "alt": "VineReader 使用说明插画：一起阅读", "caption": "使用说明 · 一起阅读" },
-    { "src": "/assets/shots/vinereader/manual-04-notes.webp", "alt": "VineReader 使用说明插画：葡萄架下做笔记", "caption": "使用说明 · 批注与笔记" }
+    { "src": "/assets/shots/vinereader/shelf-light.webp", "alt": "VineReader 书架界面（浅色）：封面墙、搜索框、类型与状态筛选、排序与备份入口", "caption": "书架：封面墙、搜索、筛选与排序（浅色）" },
+    { "src": "/assets/shots/vinereader/shelf-dark.webp", "alt": "VineReader 书架界面（深色）", "caption": "书架：深色主题" },
+    { "src": "/assets/shots/vinereader/reader-manual.webp", "alt": "VineReader 阅读器界面：打开内置使用说明图册，顶部为进度条、批注与书籍信息，底部为翻页、字号行距、显示方式、搜索与目录", "caption": "阅读器：内置使用说明图册、进度条与阅读工具栏" },
+    { "src": "/assets/shots/vinereader/settings-typography.webp", "alt": "VineReader 设置界面：阅读排版页的字号、行距与字体选项", "caption": "设置：主题与联网、阅读排版、文件关联、导入来源与诊断记录" },
+    { "src": "/assets/shots/vinereader/manual-01-cover.webp", "alt": "VineReader 使用说明封面", "caption": "使用说明图册 · 封面" },
+    { "src": "/assets/shots/vinereader/manual-02-welcome.webp", "alt": "VineReader 使用说明插画：窗边读书", "caption": "使用说明图册 · 欢迎" },
+    { "src": "/assets/shots/vinereader/manual-03-reading.webp", "alt": "VineReader 使用说明插画：一起阅读", "caption": "使用说明图册 · 一起阅读" },
+    { "src": "/assets/shots/vinereader/manual-04-notes.webp", "alt": "VineReader 使用说明插画：葡萄架下做笔记", "caption": "使用说明图册 · 批注与笔记" }
   ],
   "get": {
     "kind": "downloads",
-    "title": "获取 VineReader",
-    "note": "源码以 MIT 许可公开；Windows 安装包可在下方下载，Linux / macOS 安装包待对应平台构建后开放。也可以按仓库说明自行构建。",
+    "title": "下载 VineReader 0.1.0",
+    "note": "源码以 MIT 许可公开。v0.1.0 是首个公开版本：Windows 安装包在下方下载（下载托管在 GitHub Releases，安装包校验值见「最新发行」一节）；Linux / macOS 安装包待对应平台构建后开放，也可以按仓库说明自行构建。",
     "items": [
       { "name": "源码仓库", "meta": "github.com/VineTurtleStudio/VineReader", "href": "https://github.com/VineTurtleStudio/VineReader", "primary": true, "note": "MIT 许可；含完整构建说明与设计文档" },
-      { "name": "Windows 安装包", "meta": "VineReader-Setup.exe · 约 6 MB（x64）", "href": "https://github.com/VineTurtleStudio/vine-releases/releases/latest/download/VineReader-Setup.exe", "pending": false, "note": "NSIS 安装包，适用于 Windows 10 / 11（需 WebView2，系统通常已内置）" },
+      { "name": "Windows 安装包", "meta": "VineReader-Setup.exe · 6.37 MB（x64）", "href": "https://github.com/VineTurtleStudio/vine-releases/releases/latest/download/VineReader-Setup.exe", "pending": false, "note": "NSIS 安装包，适用于 Windows 10 / 11（需 WebView2，系统通常已内置）；未做代码签名，SmartScreen 提示时选「更多信息 → 仍要运行」" },
       { "name": "Linux 安装包", "meta": "deb + AppImage · x86_64", "href": "https://github.com/VineTurtleStudio/vine-releases/releases/latest/download/VineReader-linux-x86_64.AppImage", "pending": true, "note": "待 Linux 构建环境出包后开放" },
       { "name": "macOS 安装包", "meta": "app + dmg · Apple Silicon", "href": "https://github.com/VineTurtleStudio/vine-releases/releases/latest/download/VineReader-macos-arm64.dmg", "pending": true, "note": "待 macOS 构建环境出包后开放" }
     ]
   },
+  "release": {
+    "version": "v0.1.0",
+    "tag": "v0.1.0",
+    "date": "2026-12-23",
+    "repo": "VineTurtleStudio/VineReader",
+    "url": "https://github.com/VineTurtleStudio/VineReader/releases/tag/v0.1.0",
+    "note": "首个公开版本，源码标签与 Windows 安装包同步发布。",
+    "notes": [
+      "首个公开版本：Windows x64 安装包（NSIS，6.37 MB），对应源码标签 v0.1.0。",
+      "本地书库：文件夹与单文件导入、拖放入库、封面墙、搜索与筛选排序；文件改名或移动后按内容指纹重新关联，失效条目置灰标注。",
+      "支持 EPUB、MOBI / PRC / PDB、AZW / AZW3、FB2、TXT、Markdown、HTML、RTF、DOCX、ODT、PDF，以及 CBZ / ZIP、CBR / RAR、CBT / TAR、CB7 / 7z 与散图文件夹。",
+      "书签、高亮、笔记与阅读进度保存在本地 SQLite；书库、批注与导入来源可导出 JSON 备份并合并恢复。",
+      "内置《VineReader 使用说明》图册，设置页可查看打开失败记录并导出诊断信息。"
+    ],
+    "file": "VineReader-Setup.exe",
+    "size": "6,370,962 字节（约 6.1 MB）",
+    "sha256": "6d43b6debf56e019b81466d7aaa1b507ef221461f437b6692a0c7548f576991c",
+    "download": {
+      "label": "下载 Windows 安装包",
+      "href": "https://github.com/VineTurtleStudio/vine-releases/releases/latest/download/VineReader-Setup.exe"
+    }
+  },
   "requirements": [
-    "运行环境：Windows 10 / 11（需 WebView2）、主流 Linux 桌面（需 WebKitGTK）、macOS 13+。",
+    "运行环境：Windows 10 / 11 x64（需 WebView2）；主流 Linux 桌面（需 WebKitGTK）与 macOS 13+ 的安装包尚未提供，可按仓库说明从源码构建。",
+    "Windows 安装包为 NSIS 安装程序，未做代码签名；首次运行如遇 SmartScreen 提示，选择「更多信息 → 仍要运行」。校验方式：certutil -hashfile VineReader-Setup.exe SHA256。",
     "源码构建：Rust ≥ 1.77、Node.js ≥ 18、pnpm ≥ 10。",
     "书库、阅读进度与批注保存在本机数据库；默认不启用遥测，不上传书库列表或阅读内容。",
     "联网元数据校对与在线导入均为主动操作，下载的封面与元数据只保存在本机缓存。",
-    "CBR 依赖系统 7-Zip；Kindle KFX、Adobe ADEPT 等商业 DRM 不在支持范围。"
+    "暂不提供自动更新；CBR 依赖系统 7-Zip；DjVu 未支持，Kindle KFX、Adobe ADEPT 等商业 DRM 不在支持范围。"
   ],
   "changelog": [
-    { "date": "2026-12-21", "text": "Windows x64 安装包（0.1.0）上线，可在本页下载。" },
-    { "date": "2026-12-19", "text": "持续迭代阅读体验、批注与导入流程。" },
-    { "date": "2026-12", "text": "完成使用说明图册与多格式阅读支持。" }
+    { "date": "2026-12-23", "text": "v0.1.0 首个公开版本发布：GitHub Release 上线 Windows x64 安装包与 SHA-256 校验值，官网补充实机界面截图。" },
+    { "date": "2026-12-19", "text": "修复单栏分页稀疏残页；删除来源、书籍与批注改用应用内确认弹窗；内置《VineReader 使用说明》图册并入仓。" },
+    { "date": "2026-12-18", "text": "新增 DOCX / ODT / RTF / Markdown / HTML 文档阅读、文件关联管理、首次启动引导、沉浸模式与护眼主题、WebDAV 与在线书库导入。" },
+    { "date": "2026-12-17", "text": "完成书库扫描、多格式阅读、封面与元数据、批注、加密口令与备份恢复的首版闭环。" }
   ],
   "related": ["vineflow", "vinescore"]
 }

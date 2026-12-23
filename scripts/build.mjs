@@ -397,6 +397,49 @@ function renderGet(p) {
       </section>`;
 }
 
+function renderRelease(p) {
+  const r = p.release;
+  if (!r) return '';
+  const meta = [r.tag ? `tag ${r.tag}` : '', r.date ? `发布于 ${r.date}` : '', r.repo ? `仓库 ${r.repo}` : '']
+    .filter(Boolean)
+    .map(esc)
+    .join(' · ');
+  const notes = (r.notes || []).length
+    ? `<ul class="plain-list release-notes">
+            ${r.notes.map((n) => `<li>${esc(n)}</li>`).join('\n            ')}
+          </ul>`
+    : '';
+  const asset = r.file
+    ? `<dl class="release-asset">
+            <div><dt>安装包</dt><dd>${esc(r.file)}</dd></div>
+            ${r.size ? `<div><dt>大小</dt><dd>${esc(r.size)}</dd></div>` : ''}
+            ${r.sha256 ? `<div><dt>SHA-256</dt><dd class="release-hash">${esc(r.sha256)}</dd></div>` : ''}
+          </dl>`
+    : '';
+  const actions = [
+    r.url
+      ? `<a class="btn btn-light" href="${attr(r.url)}"${extAttrs(r.url)}>查看 GitHub Release <span aria-hidden="true">↗</span></a>`
+      : '',
+    r.download
+      ? `<a class="btn btn-primary" href="${attr(r.download.href)}"${extAttrs(r.download.href)}>${esc(r.download.label || '下载')} <span aria-hidden="true">→</span></a>`
+      : '',
+  ]
+    .filter(Boolean)
+    .join('\n            ');
+  return `<section class="section" id="release">
+        <div class="wrap narrow">
+          <h2 class="section-title">最新发行${r.version ? ` <span class="title-count">${esc(r.version)}</span>` : ''}</h2>
+          ${r.note ? `<p class="section-note">${esc(r.note)}</p>` : ''}
+          <div class="release-box">
+          ${meta ? `<p class="release-meta">${meta}</p>` : ''}
+          ${notes}
+          ${asset}
+          ${actions ? `<div class="cta-row">\n            ${actions}\n          </div>` : ''}
+          </div>
+        </div>
+      </section>`;
+}
+
 function renderRequirements(p) {
   if (!p.requirements?.length) return '';
   return `<section class="section" id="requirements">
@@ -477,6 +520,7 @@ function buildJsonLd(p) {
   if (p.version && !['dev', '开发版', '0.x'].includes(p.version)) data.softwareVersion = p.version;
   if (p.license) data.license = p.license;
   if (p.updated) data.dateModified = p.updated;
+  if (p.release?.url) data.releaseNotes = p.release.url;
   const sameAs = [p.repo, p.homepage].filter(Boolean);
   if (sameAs.length) data.sameAs = sameAs;
   if (Array.isArray(p.shots) && p.shots.length) data.screenshot = cfg.url + p.shots[0].src;
@@ -498,6 +542,7 @@ function renderDetail(p) {
     renderApps(p),
     renderFormats(p),
     renderGet(p),
+    renderRelease(p),
     renderProgress(p),
     renderRequirements(p),
     renderChangelog(p),
