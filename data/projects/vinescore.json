@@ -6,15 +6,15 @@
   "tagline": "在手机和平板上手写五线谱，直接变成结构化乐谱",
   "family": "creative",
   "type": "product",
-  "status": "preview",
-  "statusLabel": "开发预览 · 未上架",
-  "version": "开发版",
-  "updated": "2026-12-11",
+  "status": "stable",
+  "statusLabel": "已上架 · 华为应用市场",
+  "version": "1.0.0",
+  "updated": "2026-12-23",
   "platforms": ["HarmonyOS NEXT（手机 / 平板）"],
   "stack": ["ArkTS", "HarmonyOS NEXT", "OpenSheetMusicDisplay", "MusicXML 4.0"],
   "icon": "/assets/icons/vinescore.png",
   "repo": "",
-  "summary": "VineScore+（藤谱+）把手写五线谱变成结构化乐谱：画布直书、几何识别、音符校对、试听、OSMD 排版预览，最后导出 MusicXML / MXL。当前为鸿蒙 NEXT 原生应用，处于开发预览阶段，暂未公开下载。",
+  "summary": "VineScore+（藤谱+）把手写五线谱变成结构化乐谱：画布直书、几何识别、音符校对、试听、OSMD 排版预览，最后导出 MusicXML / MXL。当前为鸿蒙 NEXT 原生应用，已以「藤谱 VineScore」上架华为应用市场。",
   "highlights": [
     { "title": "手写直书", "desc": "五线谱画布自动延伸，支持横竖屏、双指滚动、手掌防误触、压感笔锋与断笔续接。" },
     { "title": "输入工具", "desc": "音符、休止、自动几何识别、自由笔、选择；符合规则的符头、符干、符尾、升降号、和弦自动归类。" },
@@ -26,7 +26,7 @@
     { "title": "导出", "desc": "MusicXML 4.0 转 MXL（OCF zip 三件套自实现，零第三方依赖），也可以导出画布 PNG。" }
   ],
   "shotsTitle": "界面预览",
-  "shotsNote": "截图来自开发阶段真机与平板，也就是应用市场上架图的原图。",
+  "shotsNote": "截图取自真机与平板，也就是华为应用市场上架图的原图。",
   "shots": [
     { "src": "/assets/shots/vinescore/01-library.webp", "alt": "VineScore+ 手机端作品目录", "caption": "作品目录与内置乐谱" },
     { "src": "/assets/shots/vinescore/02-editor.webp", "alt": "VineScore+ 手机端乐谱编辑界面", "caption": "手机竖屏 · 乐谱编辑" },
@@ -36,17 +36,18 @@
     { "src": "/assets/shots/vinescore/04-tablet-library.webp", "alt": "VineScore+ 平板竖屏作品与内置乐谱", "caption": "平板竖屏 · 作品与内置乐谱" }
   ],
   "get": {
-    "kind": "preview",
-    "title": "暂未公开下载",
-    "note": "VineScore+ 目前处于开发预览阶段，还没有上架应用市场，也不提供公开安装包。上面的截图来自开发阶段真机。"
+    "kind": "none",
+    "title": "已上架华为应用市场",
+    "note": "在华为应用市场搜索「藤谱 VineScore」即可下载安装，当前版本 1.0.0。暂不提供独立安装包下载。"
   },
   "requirements": [
     "目标平台：HarmonyOS NEXT（API 26）手机与平板。",
-    "开发构建：DevEco Studio；核心算法与页面需要在真实设备上验证。",
+    "安装方式：在华为应用市场搜索「藤谱 VineScore」下载安装。",
     "AI 识谱为可选功能，需要你自备 OpenAI 兼容接口的 API Key 并主动开启。",
     "手写识别、编辑、试听与导出均在设备本地完成。"
   ],
   "changelog": [
+    { "date": "2026-12-23", "text": "已以「藤谱 VineScore」正式上架华为应用市场。" },
     { "date": "2026-11-25", "text": "补齐手机 / 平板横竖屏四组上架图，共 20 张。" },
     { "date": "2026-11", "text": "完成手写识别、校对面板、试听、OSMD 排版预览与 MXL 导出闭环。" }
   ],
