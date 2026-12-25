@@ -8,6 +8,8 @@
   <code>静态网站</code> · <code>Node.js 生成</code> · <code>GitHub Pages</code>
 </p>
 
+[![CI](https://github.com/VineTurtleStudio/VineSite/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/VineTurtleStudio/VineSite/actions/workflows/ci.yml)
+
 ---
 
 `vine.grapeleafi.top` 的源码：藤栖龟舍（VineTurtle Studio）旗下 Vine 系列产品的介绍页与下载入口。纯静态站，零 npm 依赖，由 Node 脚本生成页面，托管在 GitHub Pages。
@@ -34,6 +36,8 @@ npm run check      # 校验字段、内部链接、外链 rel、敏感信息
 npm run serve      # 本地预览 http://127.0.0.1:4173/
 npm run og         # 重新生成 OG 分享图（改了项目名 / 副标题 / 图标后跑）
 ```
+
+> CI：GitHub Actions 在 `ubuntu-latest` 上运行 `node scripts/build.mjs` 与 `node scripts/check.mjs`，并校验提交的生成页面与脚本产物一致（`sitemap.xml` 首页的 `lastmod` 取构建当天日期，不参与比对）。工作流已配置，首次运行结果待 CI 验证。
 
 ## 目录结构
 
