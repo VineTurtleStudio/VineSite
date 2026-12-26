@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PageDesk — 扫描件逐页转图与自动扶正 · Vine 系列</title>
+  <meta name="description" content="给 OCR 准备一张版面可还原、字不被吃掉的灰度页图。PageDesk 把扫描件、PDF、多页 TIFF、CBZ / CBR / CB7 和整个图片目录统一走一条管线：逐页转灰度图、自动纠斜、可选透视校正，默认不动">
+  <link rel="canonical" href="https://vine.grapeleafi.top/projects/pagedesk/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Vine 系列">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:title" content="PageDesk — 扫描件逐页转图与自动扶正 · Vine 系列">
+  <meta property="og:description" content="给 OCR 准备一张版面可还原、字不被吃掉的灰度页图。PageDesk 把扫描件、PDF、多页 TIFF、CBZ / CBR / CB7 和整个图片目录统一走一条管线：逐页转灰度图、自动纠斜、可选透视校正，默认不动">
+  <meta property="og:url" content="https://vine.grapeleafi.top/projects/pagedesk/">
+  <meta property="og:image" content="https://vine.grapeleafi.top/assets/og/pagedesk.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:alt" content="PageDesk — 扫描件逐页转图与自动扶正">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="PageDesk — 扫描件逐页转图与自动扶正 · Vine 系列">
+  <meta name="twitter:description" content="给 OCR 准备一张版面可还原、字不被吃掉的灰度页图。PageDesk 把扫描件、PDF、多页 TIFF、CBZ / CBR / CB7 和整个图片目录统一走一条管线：逐页转灰度图、自动纠斜、可选透视校正，默认不动">
+  <meta name="theme-color" content="#12271C">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" type="image/svg+xml" href="/assets/brand/mark.svg">
+  <link rel="stylesheet" href="/assets/css/site.css">
+  
+</head>
+<body class="page-detail family-reading">
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="/" aria-label="Vine 系列首页">
+        <img src="/assets/brand/mark.svg" width="34" height="34" alt="">
+        <span class="brand-text"><strong>Vine</strong> 系列</span>
+      </a>
+      <nav class="site-nav" aria-label="产品分类">
+        <a href="/#reading">阅读 · 文档 · 计划</a>
+      <a href="/#tools">协作 · 系统 · 文件工具</a>
+      <a href="/#creative">媒体 · 桌面 · 创作</a>
+        <a class="nav-out" href="https://grapeleafi.top" target="_blank" rel="noopener noreferrer">藤栖龟舍 <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+<div class="detail family-reading">
+      <header class="detail-hero">
+        <div class="wrap">
+          <nav class="crumbs" aria-label="面包屑">
+            <a href="/">Vine 系列</a><span aria-hidden="true">/</span><a href="/#reading">阅读 · 文档 · 计划</a><span aria-hidden="true">/</span><span>PageDesk</span>
+          </nav>
+          <div class="detail-hero-inner">
+            <img class="detail-icon" src="/assets/icons/pagedesk.png" width="128" height="128" alt="PageDesk 图标">
+            <div class="detail-head">
+              <div class="detail-title-row">
+                <h1>PageDesk</h1>
+                <span class="status status-beta">开发版 · 单 jar</span>
+              </div>
+              <p class="detail-sub">扫描件逐页转图与自动扶正</p>
+              <p class="detail-tagline">给 OCR 准备一张版面可还原、字不被吃掉的灰度页图</p>
+              <div class="chips"><span class="chip">Windows</span><span class="chip">macOS</span><span class="chip">Linux</span></div>
+              <div class="cta-row"><a class="btn btn-primary" href="https://github.com/VineTurtleStudio/PageDesk" target="_blank" rel="noopener noreferrer">查看仓库 <span aria-hidden="true">→</span></a></div>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <section class="section section-intro">
+        <div class="wrap narrow">
+          <p class="lead">PageDesk 把扫描件、PDF、多页 TIFF、CBZ / CBR / CB7 和整个图片目录统一走一条管线：逐页转灰度图、自动纠斜、可选透视校正，默认不动版面；PDF 自带文字层会顺手导出 text.jsonl 与版面结构，不必再 OCR 一遍。</p>
+          <dl class="meta-row"><div><dt>分类</dt><dd>阅读 · 文档 · 计划</dd></div><div><dt>版本</dt><dd>1.14.0</dd></div><div><dt>最近更新</dt><dd>2026-12-26</dd></div><div><dt>技术栈</dt><dd>Java 21 · Maven · PDFBox · TwelveMonkeys</dd></div></dl>
+        </div>
+      </section>
+
+<section class="section" id="features">
+        <div class="wrap">
+          <h2 class="section-title">功能与特性</h2>
+          <div class="feature-grid">
+            <article class="feature">
+              <span class="feature-no">01</span>
+              <div>
+                <h3>五种输入一条管线</h3>
+                <p>PDF、单图、多页 TIFF、CBZ / ZIP 漫画包与整个图片目录都能直接处理，CBR / CB7 同样支持，目录里混着图片和 PDF 也行。</p>
+              </div>
+            </article>
+            <article class="feature">
+              <span class="feature-no">02</span>
+              <div>
+                <h3>三档输出</h3>
+                <p>layout 保版面供 OCR；scan 出干净图给人工看；print 把纸底压成纯白、笔画拉成印刷级硬边。</p>
+              </div>
+            </article>
+            <article class="feature">
+              <span class="feature-no">03</span>
+              <div>
+                <h3>自动扶正</h3>
+                <p>自动纠斜与可选的页面四边检测 / 透视校正；摊开扫描的书可自动拆成单页，日漫支持从右往左。</p>
+              </div>
+            </article>
+            <article class="feature">
+              <span class="feature-no">04</span>
+              <div>
+                <h3>版面还原</h3>
+                <p>导出逐行外框、段落、页眉页脚、旋转文字块、图块与阅读顺序（layout.jsonl），以及 PDF 自带文字层（text.jsonl）。</p>
+              </div>
+            </article>
+            <article class="feature">
+              <span class="feature-no">05</span>
+              <div>
+                <h3>回写 PDF 与断点续跑</h3>
+                <p>--to-pdf 把页图按原页尺寸打包回 PDF，可直接喂下游 OCR；支持 --skip-existing 断点续跑与多线程并行。</p>
+              </div>
+            </article>
+            <article class="feature">
+              <span class="feature-no">06</span>
+              <div>
+                <h3>纯 Java 单 jar</h3>
+                <p>只用纯 Java 实现算子，不含原生库，JDK 21+ 在 Windows / macOS / Linux 上直接运行。</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="get">
+        <div class="wrap narrow">
+          <h2 class="section-title">源码与构建</h2>
+          <p class="section-note">源码在 GitHub 公开，单 jar 可在三大桌面平台运行；发行包整理后开放下载。</p>
+          <ul class="dl-list">
+          <li class="dl-row dl-picked">
+            <div class="dl-main">
+              <p class="dl-name">源码仓库</p>
+              <p class="dl-meta">github.com/VineTurtleStudio/PageDesk</p>
+              <p class="dl-note">Java 21 + Maven</p>
+            </div>
+            <a class="btn btn-primary" href="https://github.com/VineTurtleStudio/PageDesk" target="_blank" rel="noopener noreferrer">查看仓库</a>
+          </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section" id="progress">
+        <div class="wrap narrow">
+          <h2 class="section-title">当前进度</h2>
+          <ul class="progress-list">
+            <li class="is-done">
+              <span class="progress-mark" aria-hidden="true">✓</span>
+              <span>三档输出（layout / scan / print）与五种输入</span>
+              <span class="progress-state">已完成</span>
+            </li>
+            <li class="is-done">
+              <span class="progress-mark" aria-hidden="true">✓</span>
+              <span>纠斜、透视校正、双页拆分与回写 PDF</span>
+              <span class="progress-state">已完成</span>
+            </li>
+            <li class="is-done">
+              <span class="progress-mark" aria-hidden="true">✓</span>
+              <span>三平台自检 CI（SelfCheck）</span>
+              <span class="progress-state">已完成</span>
+            </li>
+            <li class="is-todo">
+              <span class="progress-mark" aria-hidden="true">·</span>
+              <span>公开发行包与界面截图</span>
+              <span class="progress-state">计划中</span>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section" id="related">
+        <div class="wrap">
+          <h2 class="section-title">相关项目</h2>
+          <div class="card-grid card-grid-3">
+            <a class="pcard family-reading pcard-compact" href="/projects/vinefolio/">
+      <div class="pcard-top">
+        <img class="pcard-icon" src="/assets/icons/vinefolio.png" width="64" height="64" alt="" loading="lazy">
+        <span class="status status-beta" title="测试版">开发版 · 免安装</span>
+      </div>
+      <div class="pcard-body">
+        <h3 class="pcard-name">VineFolio</h3>
+        <p class="pcard-sub">藤页工坊 · 扫描书页整理</p>
+        <p class="pcard-tagline">把扫描书页整理成 CBZ / PDF / EPUB 的 Windows 绿色版工具</p>
+      </div>
+      <div class="pcard-foot">
+        <div class="pcard-chips"><span class="chip">Windows（免安装绿色版）</span></div>
+        <span class="pcard-go" aria-hidden="true">查看 <span>→</span></span>
+      </div>
+    </a>
+            <a class="pcard family-reading pcard-compact" href="/projects/vinereader/">
+      <div class="pcard-top">
+        <img class="pcard-icon" src="/assets/icons/vinereader.png" width="64" height="64" alt="" loading="lazy">
+        <span class="status status-preview" title="预览版">0.1.0 · 首个公开版</span>
+      </div>
+      <div class="pcard-body">
+        <h3 class="pcard-name">VineReader</h3>
+        <p class="pcard-sub">本地电子书与漫画阅读器</p>
+        <p class="pcard-tagline">书库、阅读、批注都留在本机，打开就能读</p>
+      </div>
+      <div class="pcard-foot">
+        <div class="pcard-chips"><span class="chip">Windows</span><span class="chip">Linux</span><span class="chip">macOS</span></div>
+        <span class="pcard-go" aria-hidden="true">查看 <span>→</span></span>
+      </div>
+    </a>
+          </div>
+        </div>
+      </section>
+    </div>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"PageDesk","description":"给 OCR 准备一张版面可还原、字不被吃掉的灰度页图","url":"https://vine.grapeleafi.top/projects/pagedesk/","image":"https://vine.grapeleafi.top/assets/icons/pagedesk.png","operatingSystem":"Windows, macOS, Linux","applicationCategory":"UtilitiesApplication","inLanguage":"zh-CN","publisher":{"@type":"Organization","name":"VineTurtle Studio","url":"https://github.com/VineTurtleStudio"},"softwareVersion":"1.14.0","dateModified":"2026-12-26","sameAs":["https://github.com/VineTurtleStudio/PageDesk"],"offers":{"@type":"Offer","price":"0","priceCurrency":"CNY"}}</script>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div class="footer-about">
+        <p class="footer-brand">Vine 系列 · VineTurtle Studio</p>
+        <p class="footer-note">本地优先的桌面、移动与自托管工具。数据留在自己手里。</p>
+      </div>
+      <div class="footer-links">
+        <a href="https://grapeleafi.top" target="_blank" rel="noopener noreferrer">藤栖龟舍</a>
+        <a href="https://github.com/VineTurtleStudio" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="/sitemap.xml">站点地图</a>
+      </div>
+    </div>
+    <p class="wrap footer-copy">© 2026 VineTurtle Studio · vine.grapeleafi.top</p>
+  </footer>
+  <div class="lightbox" id="lightbox" hidden aria-hidden="true" role="dialog" aria-modal="true" aria-label="截图预览">
+    <button class="lightbox-close" type="button" aria-label="关闭预览">×</button>
+    <button class="lightbox-nav lightbox-prev" type="button" aria-label="上一张">‹</button>
+    <figure class="lightbox-figure">
+      <img class="lightbox-img" src="" alt="">
+      <figcaption class="lightbox-caption"></figcaption>
+    </figure>
+    <button class="lightbox-nav lightbox-next" type="button" aria-label="下一张">›</button>
+  </div>
+  <script src="/assets/js/site.js" defer></script>
+</body>
+</html>

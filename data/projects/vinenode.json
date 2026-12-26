@@ -1,0 +1,43 @@
+{
+  "slug": "vinenode",
+  "order": 12,
+  "name": "VineNode",
+  "subtitle": "本机常驻服务托管",
+  "tagline": "一个守护进程，一个桌面控制台，把本机常驻服务管起来",
+  "family": "tools",
+  "type": "project",
+  "status": "beta",
+  "statusLabel": "开发版 · 0.2.24",
+  "version": "0.2.24",
+  "updated": "2026-12-26",
+  "platforms": ["Windows 10 / 11（需要 WebView2）"],
+  "stack": ["Rust", "Tauri 2", "React", "xterm.js"],
+  "icon": "/assets/icons/vinenode.png",
+  "repo": "https://github.com/VineTurtleStudio/VineNode",
+  "summary": "VineNode 把本机上长期运行的服务（Minecraft 服务器、VineChat、FileBridge 或任意自定义进程）收进同一个无窗口守护进程 vined，再由桌面控制台 VineNode.exe 统一看终端、改配置、启停、查崩溃原因和备份存档，绿色免安装。",
+  "highlights": [
+    { "title": "服务托管", "desc": "每个服务一份 service.toml 定义，支持启动、停止、重启、强制结束、自动重启、退避重试与失败熔断；守护崩溃后重启还能认领仍在运行的外部进程。" },
+    { "title": "桌面控制台", "desc": "服务列表与状态、内置终端、跨服务日志聚合与过滤、托盘常驻、危险操作确认、Windows 桌面通知。" },
+    { "title": "配置与备份", "desc": "表单化编辑 server.properties 与 service.toml；世界冷备份 / 热备份（RCON）、自动校验、恢复与异地副本。" },
+    { "title": "Minecraft 运维", "desc": "从零一键安装原版 / Paper / Fabric / Arclight，自动探测或下载 Java；白名单、OP、封禁、插件与模组管理、版本更新检测。" },
+    { "title": "网络面板", "desc": "Cloudflare DNS / SRV 记录、DDNS 自动同步、多隧道穿透健康检查与流量配额、SRV 多记录自动调度。" },
+    { "title": "定时任务与诊断", "desc": "每日定时重启、备份、发送控制台命令；企业微信 / 钉钉 / 飞书 Webhook 推送与一键导出脱敏诊断包。" }
+  ],
+  "progress": [
+    { "done": true, "text": "守护进程 vined：服务模型、进程 / 日志托管、IPC 与 CLI" },
+    { "done": true, "text": "桌面控制台：终端、日志、配置、备份、网络与新建服务向导" },
+    { "done": true, "text": "Minecraft 运维、每日定时任务、通知与诊断包" },
+    { "done": false, "text": "ConPTY 彩色终端" },
+    { "done": false, "text": "公开安装包与界面截图" }
+  ],
+  "shots": [],
+  "get": {
+    "kind": "none",
+    "title": "源码与构建",
+    "note": "源码在 GitHub 公开，面向 Windows 桌面；绿色便携包整理后开放下载。",
+    "items": [
+      { "name": "源码仓库", "meta": "github.com/VineTurtleStudio/VineNode", "href": "https://github.com/VineTurtleStudio/VineNode", "primary": true, "note": "Rust + Tauri 2" }
+    ]
+  },
+  "related": ["vinechat", "vinedeck"]
+}

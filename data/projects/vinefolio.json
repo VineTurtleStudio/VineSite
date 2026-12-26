@@ -29,7 +29,8 @@
     { "done": true, "text": "功能卡片工具箱与经典工作台" },
     { "done": true, "text": "免安装绿色版打包（PyInstaller）" },
     { "done": false, "text": "发行包上传与公开下载" },
-    { "done": false, "text": "界面截图与规范图标" }
+    { "done": true, "text": "规范图标（39 枚 v3 终稿）" },
+    { "done": false, "text": "界面截图" }
   ],
   "shots": [],
   "get": {

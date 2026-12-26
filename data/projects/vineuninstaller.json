@@ -26,7 +26,8 @@
     { "done": true, "text": "分组列表、搜索与详情" },
     { "done": true, "text": "卸载与残留清理" },
     { "done": false, "text": "公开安装包（deb / AppImage）" },
-    { "done": false, "text": "界面截图与规范图标" }
+    { "done": true, "text": "规范图标（39 枚 v3 终稿）" },
+    { "done": false, "text": "界面截图" }
   ],
   "shots": [],
   "get": {

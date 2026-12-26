@@ -29,7 +29,8 @@
     { "done": true, "text": "导出 Excel / CSV / JSON" },
     { "done": true, "text": "局域网加密配对与增量同步" },
     { "done": false, "text": "公开发行包" },
-    { "done": false, "text": "界面截图与规范图标" }
+    { "done": true, "text": "规范图标（39 枚 v3 终稿）" },
+    { "done": false, "text": "界面截图" }
   ],
   "shots": [],
   "get": {

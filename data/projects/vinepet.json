@@ -29,7 +29,7 @@
     { "done": true, "text": "帧动画状态机与宠物包导入" },
     { "done": true, "text": "沙箱插件与可选 AI 聊天插件" },
     { "done": true, "text": "开机自启、托盘菜单与多显示器支持" },
-    { "done": false, "text": "新版应用图标替换（旧角色头像停用）" },
+    { "done": true, "text": "新版应用图标替换（39 枚 v3 终稿）" },
     { "done": false, "text": "打包发布与首次公开版本" }
   ],
   "shots": [],

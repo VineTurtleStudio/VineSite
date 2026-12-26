@@ -1,0 +1,42 @@
+{
+  "slug": "pagedesk",
+  "order": 13,
+  "name": "PageDesk",
+  "subtitle": "扫描件逐页转图与自动扶正",
+  "tagline": "给 OCR 准备一张版面可还原、字不被吃掉的灰度页图",
+  "family": "reading",
+  "type": "project",
+  "status": "beta",
+  "statusLabel": "开发版 · 单 jar",
+  "version": "1.14.0",
+  "updated": "2026-12-26",
+  "platforms": ["Windows", "macOS", "Linux"],
+  "stack": ["Java 21", "Maven", "PDFBox", "TwelveMonkeys"],
+  "icon": "/assets/icons/pagedesk.png",
+  "repo": "https://github.com/VineTurtleStudio/PageDesk",
+  "summary": "PageDesk 把扫描件、PDF、多页 TIFF、CBZ / CBR / CB7 和整个图片目录统一走一条管线：逐页转灰度图、自动纠斜、可选透视校正，默认不动版面；PDF 自带文字层会顺手导出 text.jsonl 与版面结构，不必再 OCR 一遍。",
+  "highlights": [
+    { "title": "五种输入一条管线", "desc": "PDF、单图、多页 TIFF、CBZ / ZIP 漫画包与整个图片目录都能直接处理，CBR / CB7 同样支持，目录里混着图片和 PDF 也行。" },
+    { "title": "三档输出", "desc": "layout 保版面供 OCR；scan 出干净图给人工看；print 把纸底压成纯白、笔画拉成印刷级硬边。" },
+    { "title": "自动扶正", "desc": "自动纠斜与可选的页面四边检测 / 透视校正；摊开扫描的书可自动拆成单页，日漫支持从右往左。" },
+    { "title": "版面还原", "desc": "导出逐行外框、段落、页眉页脚、旋转文字块、图块与阅读顺序（layout.jsonl），以及 PDF 自带文字层（text.jsonl）。" },
+    { "title": "回写 PDF 与断点续跑", "desc": "--to-pdf 把页图按原页尺寸打包回 PDF，可直接喂下游 OCR；支持 --skip-existing 断点续跑与多线程并行。" },
+    { "title": "纯 Java 单 jar", "desc": "只用纯 Java 实现算子，不含原生库，JDK 21+ 在 Windows / macOS / Linux 上直接运行。" }
+  ],
+  "progress": [
+    { "done": true, "text": "三档输出（layout / scan / print）与五种输入" },
+    { "done": true, "text": "纠斜、透视校正、双页拆分与回写 PDF" },
+    { "done": true, "text": "三平台自检 CI（SelfCheck）" },
+    { "done": false, "text": "公开发行包与界面截图" }
+  ],
+  "shots": [],
+  "get": {
+    "kind": "none",
+    "title": "源码与构建",
+    "note": "源码在 GitHub 公开，单 jar 可在三大桌面平台运行；发行包整理后开放下载。",
+    "items": [
+      { "name": "源码仓库", "meta": "github.com/VineTurtleStudio/PageDesk", "href": "https://github.com/VineTurtleStudio/PageDesk", "primary": true, "note": "Java 21 + Maven" }
+    ]
+  },
+  "related": ["vinefolio", "vinereader"]
+}

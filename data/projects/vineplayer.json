@@ -29,7 +29,8 @@
     { "done": true, "text": "字幕轨道" },
     { "done": true, "text": "系统托盘与迷你播放器" },
     { "done": false, "text": "公开发行包（需随包分发 FFmpeg sidecar）" },
-    { "done": false, "text": "界面截图与规范图标" }
+    { "done": true, "text": "规范图标（39 枚 v3 终稿）" },
+    { "done": false, "text": "界面截图" }
   ],
   "shots": [],
   "get": {
